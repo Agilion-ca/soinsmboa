@@ -1,14 +1,14 @@
 {
   "meta": {
     "slug": "rentrer-au-cameroun-pour-s-occuper-d-un-parent-malade-conseils-pour-preparer-vot",
-    "date": "2026-11-01",
+    "date": "2026-12-12",
     "title": {
-      "fr": "Retour Cameroun soins parent malade : préparez votre venue",
-      "en": "Return to Cameroon to care for a sick parent: key tips"
+      "fr": "Retour Cameroun soins parent malade : préparez votre voyage",
+      "en": "Return Cameroon care sick parent: prepare your visit"
     },
     "description": {
-      "fr": "Préparer votre retour Cameroun soins parent malade demande organisation et bons contacts. Hôpitaux, garde-malades, budget : tout ce qu'il faut savoir.",
-      "en": "Planning your return to Cameroon to care for a sick parent? Find practical tips on hospitals, home caregivers and costs. Everything you need to know."
+      "fr": "Préparer son retour Cameroun pour soins parent malade : démarches, garde-malade, budget FCFA. Nos conseils pratiques pour la diaspora.",
+      "en": "Planning your return to Cameroon to care for a sick parent? Find practical tips on caregivers, costs and logistics. Everything you need to know."
     },
     "focus_keyword": {
       "fr": "retour Cameroun soins parent malade",
@@ -24,7 +24,7 @@
         "caregiver Douala Yaoundé"
       ]
     },
-    "reading_time": 15,
+    "reading_time": 16,
     "category": "diaspora",
     "tags": [
       "garde-malade",
@@ -49,17 +49,17 @@
         }
       },
       {
-        "href": "/blog/payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon",
+        "href": "/blog/diaspora-africaine-comment-veiller-sur-vos-parents-malades-au-cameroun-depuis-l-",
         "text": {
-          "fr": "payer les soins depuis l'étranger",
-          "en": "paying for care from abroad"
+          "fr": "gérer les soins à distance depuis l'Europe",
+          "en": "managing care remotely from Europe"
         }
       },
       {
-        "href": "/blog/15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun",
+        "href": "/blog/combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence",
         "text": {
-          "fr": "choisir un bon garde-malade",
-          "en": "choosing the right caregiver"
+          "fr": "les tarifs d'un garde-malade à Douala",
+          "en": "caregiver costs in Douala"
         }
       }
     ]
@@ -67,62 +67,62 @@
   "hero": {
     "src": "/blog/images/rentrer-au-cameroun-pour-s-occuper-d-un-parent-malade-conseils-pour-preparer-vot.jpg",
     "alt": {
-      "fr": "Fille de la diaspora retrouvant sa mère malade à domicile — retour Cameroun soins parent malade à Yaoundé",
-      "en": "Diaspora daughter reuniting with her sick mother at home — return Cameroon care sick parent in Yaoundé"
+      "fr": "Membre de la diaspora en retour Cameroun pour soins parent malade, tenant la main d'un proche âgé à domicile à Douala",
+      "en": "Diaspora member returning to Cameroon to care for a sick parent, holding an elderly relative's hand at home in Douala"
     },
-    "photographer": "YouVersion",
-    "photographer_url": "https://unsplash.com/@youversion?utm_source=gardemalade&utm_medium=referral",
-    "photo_url": "https://unsplash.com/photos/man-in-white-button-up-shirt-sitting-beside-woman-in-black-sleeveless-shirt-fJ6AeCf6YRw?utm_source=gardemalade&utm_medium=referral",
-    "unsplash_id": "fJ6AeCf6YRw"
+    "photographer": "Age Cymru",
+    "photographer_url": "https://unsplash.com/@agecymru?utm_source=gardemalade&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/elderly-people-and-caregiver-in-a-common-room-mH448Q_xLs4?utm_source=gardemalade&utm_medium=referral",
+    "unsplash_id": "mH448Q_xLs4"
   },
   "body_images": [],
   "content": {
     "chapeau": {
-      "fr": "Préparer un retour Cameroun soins parent malade, ce n'est pas chose facile — surtout quand on gère tout depuis Paris, Montréal ou Londres. Entre le billet d'avion, le suivi médical à organiser et la famille à rassurer, les premières semaines peuvent vite devenir chaotiques. Cet article est là pour vous aider à anticiper, étape par étape, afin que votre venue à Douala ou Yaoundé soit utile, organisée et moins épuisante.",
-      "en": "Planning your return to Cameroon to care for a sick parent is one of the hardest things you'll do from abroad — juggling work, flights, and medical logistics while your family back home is overwhelmed. Whether your parent is recovering after a hospital stay at the Hôpital Général de Douala or managing a chronic illness in Yaoundé, this guide will help you prepare your visit properly so you can focus on what matters most: being there."
+      "fr": "Préparer son retour Cameroun pour soins parent malade, c'est l'une des décisions les plus difficiles que la diaspora puisse prendre — entre le billet d'avion, le congé à négocier et l'organisation sur place. Ce guide pratique est fait pour toi : que tu rentres de Paris, de Montréal ou de Londres, voici comment anticiper chaque étape pour que ton séjour soit utile, sans te retrouver dépassé dès le premier jour.",
+      "en": "Planning your return to Cameroon to care for a sick parent is one of the most emotionally charged decisions you'll ever make. Between booking flights, negotiating time off work and sorting out care arrangements back home, it can feel completely overwhelming. This practical guide is written for diaspora members coming from the UK, the US, Canada or Europe — so you can land in Douala or Yaoundé prepared, not panicking."
     },
     "sections": [
       {
         "heading": {
-          "fr": "Retour Cameroun soins parent malade : ce qu'il faut évaluer avant d'atterrir",
-          "en": "Return Cameroon care sick parent: what to assess before you land"
+          "fr": "Retour Cameroun soins parent malade : ce qu'il faut organiser avant de décoller",
+          "en": "Return Cameroon care sick parent: what to arrange before you board"
         },
         "body": {
-          "fr": "<p>Avant même d'acheter votre billet, il faut avoir une image claire de la situation médicale de votre parent. Trop souvent, on arrive au Cameroun sans avoir posé les bonnes questions à distance, et on se retrouve dépassé dès le premier jour. La famille, c'est sacré — mais elle a aussi tendance à minimiser la gravité pour ne pas inquiéter ceux qui sont loin.</p><p>Commencez par obtenir un <strong>compte-rendu médical récent</strong> de l'hôpital qui suit votre parent. Si votre père est suivi à l'<strong>Hôpital Général de Douala</strong> ou à l'<strong>Hôpital Central de Yaoundé</strong>, demandez à un proche de vous envoyer une photo du dernier ordonnancier et du carnet de santé. Cela vous permettra de préparer une liste de questions précises pour le médecin traitant.</p><p>Évaluez aussi le niveau d'autonomie de votre parent :</p><ul><li>Peut-il se déplacer seul, même avec un taxi-moto ?</li><li>Y a-t-il quelqu'un à la maison en permanence pour le surveiller ?</li><li>Ses médicaments sont-ils disponibles localement et régulièrement pris ?</li></ul><p>Ces réponses vous aideront à décider si un <a href=\"/services#garde\">garde-malade à domicile</a> doit être mis en place avant votre arrivée — ou si votre présence seule suffit sur le court terme. Si vous avez déjà des doutes, consultez notre guide sur <a href=\"/blog/15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun\">les questions à poser avant de recruter un garde-malade</a> : cela vous évitera de recruter à la va-vite une fois sur place.</p>",
-          "en": "<p>Before you book your flight, you need a clear picture of your parent's medical situation. It's tempting to just get on the plane and figure things out when you arrive — but landing without information often means your first week is pure chaos rather than quality time with your loved one.</p><p>Start by asking a trusted family member to send you a photo of the most recent medical documents — prescriptions, hospital discharge papers, anything from the <strong>Hôpital Général de Douala</strong> or <strong>CHU de Yaoundé</strong>. This way, you can prepare intelligent questions for the doctor before your arrival.</p><p>Then assess your parent's current level of independence:</p><ul><li>Can they move around the house safely on their own?</li><li>Is there someone at home with them day and night?</li><li>Are they taking their medications consistently?</li></ul><p>Based on these answers, you'll know whether you need to arrange <a href=\"/services#garde\">professional home care</a> before you even land. Setting this up in advance — rather than scrambling during your visit — makes an enormous difference. If you're unsure what to look for in a caregiver, our guide on <a href=\"/blog/15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun\">the right questions to ask before hiring a caregiver in Cameroon</a> is a good starting point.</p>"
+          "fr": "<p>La famille, c'est sacré — et quand un parent tombe malade au Cameroun, l'appel du cœur est immédiat. Mais rentrer sans avoir rien préparé, c'est s'exposer à des semaines de stress inutile. La première chose à faire, avant même d'acheter ton billet, c'est de <strong>cerner le niveau de dépendance réel de ton parent</strong>.</p><p>Appelle le médecin traitant. Si ton père ou ta mère est suivi à l'<strong>Hôpital Général de Douala</strong>, à l'<strong>Hôpital Central de Yaoundé</strong> ou à la <strong>Polyclinique Bonanjo</strong>, demande un compte-rendu médical écrit avant ton arrivée. Certains médecins acceptent désormais les appels WhatsApp ou les téléconsultations — des plateformes comme Clinic Home proposent même des consultations médicales à distance avec des médecins camerounais, ce qui te permet d'avoir un premier bilan sans attendre d'atterrir.</p><p>Ensuite, évalue si un <strong>garde-malade à domicile</strong> sera nécessaire pendant ton séjour — ou après, quand tu repartiras. Découvrez <a href=\"/services#garde\">notre service de garde-malade</a> pour comprendre ce que cela implique concrètement. Prévoir cette ressource à l'avance, c'est éviter de passer tes premières nuits au chevet d'un parent sans avoir dormi.</p><p>Pense aussi aux <strong>médicaments</strong> : certains traitements spécialisés peuvent être difficiles à trouver dans les pharmacies de quartier. Si ton parent prend un traitement chronique, vérifie les disponibilités avant de partir — et prévois d'en apporter une partie dans tes bagages si c'est légalement possible selon ton pays de résidence.</p>",
+          "en": "<p>Before you book your flight, take a breath and make a plan. Returning to Cameroon to care for a sick parent is far more manageable when you've done some groundwork from abroad. The first step is to <strong>get a clear picture of your parent's current medical situation</strong>.</p><p>If your parent is being treated at the <strong>Hôpital Général de Douala</strong> or <strong>CHU de Yaoundé</strong>, ask a trusted family member to request a written medical summary from the attending doctor. Platforms like Clinic Home now offer remote consultations with Cameroonian doctors — which means you can get a real medical briefing before you even land.</p><p>Once you understand the level of care needed, decide whether a <strong>professional home caregiver</strong> will be required during your stay — and importantly, after you leave. Explore <a href=\"/services#garde\">our caregiver service</a> to understand what's available and how it works. Booking a caregiver in advance rather than scrambling on arrival makes an enormous difference.</p><p>Also think about <strong>medication</strong>: some specialist treatments can be hard to find in local pharmacies. If your parent is on a chronic treatment plan, verify availability before you travel and consider bringing a supply with you if permitted by your country's regulations.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Organiser le retour Cameroun soins parent malade : logistique, budget et garde-malade",
-          "en": "Organising your return Cameroon care sick parent: budget, logistics and home support"
+          "fr": "Retour Cameroun soins parent malade : comprendre ce que tu vas vraiment trouver sur place",
+          "en": "What you'll actually find when you return to Cameroon to care for a sick parent"
         },
         "body": {
-          "fr": "<p>Cécile Atangana, rentrée de Paris il y a quelques mois pour s'occuper de son père après une hospitalisation à la <strong>Polyclinique Bonanjo</strong>, raconte : <em>«&nbsp;J'avais prévu deux semaines. J'en ai passé six, parce que je n'avais rien organisé à l'avance. Le plus dur, c'était de trouver quelqu'un de confiance pour rester avec Papa après mon départ.&nbsp;»</em> Cette situation, beaucoup de membres de la diaspora la vivent.</p><p>La première chose à budgéter, c'est le <strong>soutien à domicile</strong>. Un garde-malade de nuit à Douala ou Yaoundé coûte généralement entre <strong>15 000 et 25 000 FCFA par nuit</strong>, selon le profil et l'expérience. Pour une présence en journée (8h à 20h), comptez entre <strong>10 000 et 18 000 FCFA</strong>. Ces tarifs varient selon les besoins médicaux spécifiques de votre parent.</p><p>Avec la vie chère et les charges qui s'accumulent, il est important de prévoir un budget réaliste dès le départ. Voici les postes essentiels à anticiper :</p><ul><li>Médicaments et consommables médicaux (pansements, sondes, gants)</li><li>Transport médical (taxi ou ambulance pour les consultations)</li><li>Rémunération du garde-malade ou auxiliaire de vie</li><li>Frais éventuels de consultation spécialisée</li></ul><p>Pour les paiements depuis la diaspora, sachez que vous pouvez régler les services à domicile via <strong>Orange Money</strong> ou <strong>MTN MoMo</strong> — sans avoir besoin d'un virement bancaire international. Notre article sur <a href=\"/blog/payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon\">payer les soins depuis l'étranger</a> vous explique exactement comment procéder.</p>",
-          "en": "<p>Cécile Atangana flew in from Paris to care for her father after his discharge from the <strong>Polyclinique Bonanjo</strong> in Douala. She had planned a two-week stay — it stretched to six weeks, because she hadn't arranged ongoing support before she arrived. <em>«&nbsp;The hardest part was finding someone reliable to stay with him after I left. I didn't want to just hand him over to anyone.&nbsp;»</em></p><p>This is one of the most common stories we hear from diaspora families. The key is to plan the <strong>handover</strong> from the very beginning — not as an afterthought on your last day.</p><p>In terms of costs, a professional night caregiver in Douala or Yaoundé typically costs between <strong>15,000 and 25,000 FCFA per night</strong>. Daytime care (roughly 8am to 8pm) runs between <strong>10,000 and 18,000 FCFA</strong>, depending on the level of medical need. These are real, concrete figures — not vague estimates.</p><p>You can pay for home care services remotely using <strong>Orange Money</strong> or <strong>MTN MoMo</strong>, which means you don't need to arrange a costly international bank transfer. Our detailed guide on <a href=\"/blog/payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon\">paying for care from abroad</a> walks you through the process step by step.</p>"
+          "fr": "<p>Je ne vais pas te mentir : la réalité du système de santé camerounais peut surprendre même ceux qui y ont grandi. Cécile Atangana, rentrée depuis Paris pour s'occuper de son père hospitalisé à Biyem-Assi (Yaoundé), nous le racontait avec franchise : <em>«&nbsp;J'avais tout planifié dans ma tête depuis la France. Sur place, j'ai réalisé que je ne savais même plus comment fonctionne le système — les horaires de garde, les frais à payer en cash, les démarches pour chaque examen. C'est une autre organisation.&nbsp;»</em></p><p>Voici ce qu'il faut anticiper :</p><ul><li>Les <strong>frais médicaux se paient souvent en cash ou via Orange Money / MTN MoMo</strong> — avoir de la liquidité disponible est indispensable, surtout pour les urgences.</li><li>Les déplacements entre le domicile et l'hôpital se font souvent en <strong>taxi</strong> ou en <strong>taxi-moto</strong> selon le quartier — prévoie un budget réaliste pour ça.</li><li>Les établissements hospitaliers demandent régulièrement des <strong>accompagnants de nuit</strong> : si personne dans la famille ne peut assurer cette présence, un garde-malade professionnel est la solution la plus sûre.</li></ul><p>Sur le plan administratif, note aussi que la convention entre la France et le Cameroun <strong>ne prévoit pas la prise en charge des soins reçus en France pour un ressortissant camerounais</strong> — ce qui signifie qu'un parent soigné en France devra assumer ses frais sur ses propres ressources ou via une assurance privée. Cette donnée est importante si tu envisages un rapatriement médical.</p><p>Pour ceux qui gèrent les soins depuis l'étranger et souhaitent en savoir plus, notre article sur <a href=\"/blog/diaspora-africaine-comment-veiller-sur-vos-parents-malades-au-cameroun-depuis-l-\">gérer les soins à distance depuis l'Europe</a> détaille les options disponibles à distance.</p>",
+          "en": "<p>Quand on rentre au mboa after years abroad, the healthcare landscape can feel both familiar and disorienting. Cécile, who flew back from Paris to care for her father in Yaoundé's Biyem-Assi neighbourhood, put it simply: <em>\"I thought I knew how things worked back home. I didn't. The system is different from what I remembered — payments, visiting hours, paperwork. Everything caught me off guard.\"</em></p><p>Here's what to genuinely expect:</p><ul><li><strong>Most medical fees are paid in cash or via mobile money</strong> — Orange Money and MTN MoMo are the main options. Make sure you have local currency or a way to transfer funds quickly.</li><li>Getting around between home and hospital means <strong>taxis or taxi-motos</strong> depending on the neighbourhood — budget for this daily cost.</li><li>Hospitals regularly expect family members or <strong>professional night caregivers</strong> to be present overnight. If family can't cover this, hiring a trained garde-malade is the most reliable solution.</li></ul><p>It's also worth knowing that the bilateral agreement between France and Cameroon <strong>does not cover medical expenses incurred in France for Cameroonian nationals</strong> — meaning a parent treated in France cannot rely on French social security reimbursement. This matters if you're considering medical repatriation.</p><p>If you're still managing things remotely, our guide on <a href=\"/blog/diaspora-africaine-comment-veiller-sur-vos-parents-malades-au-cameroun-depuis-l-\">managing care from abroad</a> outlines what's possible from Europe or North America.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Préparer la suite : maintenir les soins après votre départ du Cameroun",
-          "en": "Planning the handover: maintaining care after you leave Cameroon"
+          "fr": "Budget, garde-malade et organisation pratique : votre checklist pour un retour réussi",
+          "en": "Budget, caregivers and logistics: your checklist for a successful visit"
         },
         "body": {
-          "fr": "<p>Tu sais, ici au Cameroun, on compte beaucoup sur la solidarité familiale — mais la famille ne peut pas tout porter indéfiniment. Votre retour est souvent une fenêtre courte : deux, trois, parfois quatre semaines. Ce qui se passe après votre départ est aussi important que votre présence sur place.</p><p>Emmanuel Nkodo, qui vit à Lyon et gère les soins de sa mère depuis Yaoundé à distance, a mis en place un système simple mais efficace : un <strong>auxiliaire de vie certifié</strong> passe tous les jours à domicile, au quartier <strong>Ngousso</strong>, et lui envoie un compte-rendu vocal via WhatsApp chaque soir. Il règle les prestations directement par <strong>Orange Money</strong> depuis la France. <em>«&nbsp;Je ne vais pas te mentir, au début j'étais sceptique. Mais aujourd'hui je dors tranquille.&nbsp;»</em></p><p>Pour mettre en place ce type de suivi, voici les étapes clés :</p><ul><li>Identifier et recruter le garde-malade ou l'auxiliaire de vie pendant votre séjour (pas à la dernière minute)</li><li>Définir un <strong>contrat clair</strong> précisant les horaires, les tâches et la rémunération</li><li>Désigner un référent familial local pour superviser et signaler tout problème</li><li>Organiser des appels vidéo réguliers avec le prestataire de soins</li></ul><p>GardeMalade Cameroun peut vous accompagner dans toute cette organisation, depuis la sélection du professionnel jusqu'au suivi à distance. Prenez contact avec nous via <a href=\"/contact\">notre formulaire en ligne</a> avant même votre départ — cela vous fera gagner un temps précieux une fois sur place.</p>",
-          "en": "<p>Your visit will have an end date — and that's okay. What matters is setting up a system that continues working after you fly back. This is where many diaspora families stumble: they spend their entire visit focused on the immediate crisis and leave without a proper handover plan.</p><p>Emmanuel Nkodo, based in Lyon, manages his mother's care in Yaoundé's <strong>Ngousso</strong> neighbourhood entirely from abroad. He works with a certified home care aide who visits daily and sends a short voice note update via WhatsApp each evening. Emmanuel transfers the monthly fee via <strong>Orange Money</strong> directly from France. It took a little setup during his visit — but now it runs smoothly.</p><p>To build a similar system, focus on these steps during your stay:</p><ul><li>Recruit and properly vet your caregiver while you're physically present — don't leave this to a family member who's already stretched thin</li><li>Put a clear agreement in writing covering hours, duties and pay (see our guide on <a href=\"/blog/contrat-de-garde-malade-au-cameroun-pourquoi-c-est-important-et-que-doit-il-cont\">caregiver contracts in Cameroon</a>)</li><li>Designate one reliable family contact locally to supervise and flag any concerns</li><li>Schedule regular video calls to maintain oversight from abroad</li></ul><p>Our team at GardeMalade Cameroun can help you structure this from start to finish — including finding the right professional before your visit even begins. Reach out through <a href=\"/contact\">our contact form</a> and we'll get back to you quickly.</p>"
+          "fr": "<p>Avec la vie chère et les imprévus médicaux, il vaut mieux surestimer son budget que se retrouver à court. Voici les postes à prévoir concrètement :</p><p><strong>Le garde-malade à domicile</strong> : selon le niveau de soins requis, les tarifs à Douala ou Yaoundé varient. Pour avoir une idée précise des fourchettes actuelles, consultez notre article sur <a href=\"/blog/combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence\">les tarifs d'un garde-malade à Douala</a>. Prévoyez aussi une semaine de chevauchement entre votre présence et la prise de poste du garde-malade, pour que la transition se passe bien.</p><p><strong>Les examens complémentaires à domicile</strong> : des services comme Clinic Home permettent désormais de réaliser des prises de sang ou des examens biologiques directement au domicile du patient, sans avoir à organiser un déplacement à l'<strong>Hôpital Laquintinie</strong> ou au <strong>CHU de Yaoundé</strong>. C'est un gain de temps réel, surtout quand le patient est peu mobile.</p><p><strong>Le paiement et les transferts d'argent</strong> : si tu rentres pour une durée limitée et que tu veux continuer à financer les soins après ton départ, les virements via Orange Money ou MTN MoMo sont les plus pratiques pour régler les prestataires locaux. Certains services acceptent aussi des virements bancaires internationaux — renseignez-vous à l'avance.</p><p>Enfin, ne sous-estimez pas <strong>l'épuisement émotionnel</strong>. Être le seul aidant de la famille lors d'un retour court, ce n'est pas chose facile. Déléguer à un professionnel une partie des soins, c'est aussi prendre soin de toi. <a href=\"/contact\">Contactez-nous</a> avant même de décoller — nous pouvons préparer ensemble un plan de soins adapté à votre situation et à votre budget.</p>",
+          "en": "<p>Getting the finances right before you land is one of the most important things you can do. Here's a practical breakdown of what to plan for:</p><p><strong>Professional home caregiver costs</strong>: rates vary depending on the level of care, the hours required, and the city. To get a realistic sense of current pricing in Douala, read our article on <a href=\"/blog/combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence\">caregiver costs in Douala</a>. Factor in at least one week of overlap between your stay and the caregiver's start date — this transition period is essential for everyone involved.</p><p><strong>At-home medical tests</strong>: services like Clinic Home now offer blood tests and biological exams conducted directly at the patient's home, removing the need to travel to <strong>Hôpital Laquintinie</strong> or the <strong>CHU de Yaoundé</strong>. For a parent with limited mobility, this is genuinely life-changing.</p><p><strong>Payments and money transfers</strong>: once you return abroad, the easiest way to continue funding your parent's care is via <strong>Orange Money or MTN MoMo</strong>. Most local caregivers and home care services accept mobile money payments. Some providers also accept international bank transfers — confirm this before you leave.</p><p>And please — don't underestimate the emotional toll of being the sole family carer during a short visit. Sharing the responsibility with a trained professional isn't giving up; it's making sure your parent gets consistent, quality care even after you've had to go back. <a href=\"/contact\">Reach out to us</a> before you travel — we can help you build a care plan that works for your timeline and your budget.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Bien gérer votre séjour sur place : conseils pour ne pas vous épuiser",
-          "en": "Making the most of your time on the ground without burning out"
+          "fr": "Préparer l'après : maintenir les soins quand vous repartez",
+          "en": "Planning for after: keeping care in place when you leave"
         },
         "body": {
-          "fr": "<p>On est ensemble — et c'est précisément pour ça qu'il faut savoir poser des limites. Quand on rentre au mboa pour s'occuper d'un parent malade, l'entourage a tendance à déléguer toutes les décisions à la personne venue de l'étranger. Résultat : vous finissez épuisé avant même d'avoir accompli ce pour quoi vous êtes venu.</p><p>Voici quelques principes concrets pour tenir sur la durée :</p><ul><li><strong>Répartissez les tâches clairement</strong> entre les membres de la famille présents à Douala ou Yaoundé. Un frère peut gérer le marché et les médicaments ; une sœur peut assurer les visites médicales en taxi.</li><li><strong>Ne jouez pas les infirmiers sans formation.</strong> Si votre parent a besoin de soins techniques — injections, soins de plaie, perfusions — faites appel à <a href=\"/services#garde\">un professionnel de santé à domicile</a>. Cela protège votre parent et vous.</li></ul><p>Pensez aussi à votre propre santé pendant ce séjour. Le décalage de rythme, la chaleur à <strong>Akwa</strong> ou <strong>Biyem-Assi</strong>, l'alimentation différente — tout cela peut vous affaiblir rapidement. Prévoyez des moments de repos, même brefs, et ne négligez pas votre hydratation et votre sommeil.</p><p>Enfin, gardez une communication transparente avec votre employeur à l'étranger. Documentez bien votre situation familiale : dans de nombreux pays (France, Canada, Belgique), il existe des dispositifs de congé pour raisons familiales ou humanitaires qui peuvent vous permettre de prolonger votre séjour si nécessaire.</p>",
-          "en": "<p>When you arrive in Cameroon to care for a sick parent, the family will often turn to you for every decision — simply because you've come from abroad and are seen as the one with resources and answers. This is both touching and exhausting. Setting clear boundaries from day one isn't selfish; it's the only way to stay effective throughout your visit.</p><p>A few practical principles that experienced diaspora caregivers swear by:</p><ul><li><strong>Divide responsibilities clearly</strong> among family members who live locally. Someone handles pharmacy runs; someone else accompanies your parent to consultations at the <strong>Hôpital Laquintinie</strong> or the <strong>CHU de Yaoundé</strong>. You coordinate and make key decisions.</li><li><strong>Don't attempt medical tasks you're not trained for.</strong> Injections, wound care, IV drips — these require a qualified professional. Our <a href=\"/services#garde\">home nursing service</a> exists precisely for this.</li></ul><p>Also: take care of yourself. The heat, the emotional weight, the disrupted sleep schedule — these take a toll faster than you'd expect. Build in rest time, eat well, and accept that you cannot do everything alone.</p><p>Before you leave your home country, check whether you're entitled to any form of family or compassionate leave. In the UK, France, Canada and the US, various provisions exist that could allow you to extend your stay without jeopardising your employment. Document your situation clearly with your employer from the start.</p>"
+          "fr": "<p>C'est souvent la partie que les familles oublient de planifier — et pourtant, c'est la plus importante. Votre retour au Cameroun pour soins à votre parent malade a une durée limitée. La vraie question, c'est : que se passe-t-il le lendemain de votre départ ?</p><p>Emmanuel, qui vit à Lyon et gère depuis des mois les soins de sa mère à Nlongkak (Yaoundé), a trouvé une solution qui fonctionne : un garde-malade à temps plein pendant la semaine, et des membres de la famille qui assurent les week-ends. <em>«&nbsp;J'ai mis du temps à accepter que je ne pouvais pas tout gérer seul depuis la France. Depuis qu'on a un professionnel sur place, je dors mieux.&nbsp;»</em></p><p>Pour que cela fonctionne sur le long terme, quelques points sont non-négociables :</p><ul><li><strong>Désigner un référent familial sur place</strong> qui fait le lien entre vous, le garde-malade et le médecin traitant.</li><li><strong>Mettre en place un suivi régulier</strong> : rapport hebdomadaire du garde-malade, appel vidéo avec le parent, contact régulier avec le médecin.</li><li><strong>Prévoir un plan B</strong> en cas d'urgence — quel hôpital, qui appelle, qui paie en premier via MTN MoMo ou Orange Money en attendant votre virement.</li></ul><p>On est ensemble dans cette démarche. <a href=\"/contact\">Contactez GardeMalade Cameroun</a> pour qu'on construise avec vous un dispositif de soins continu, que vous soyez à Douala ou à l'autre bout du monde.</p>",
+          "en": "<p>This is the part most families forget to plan — and yet it's arguably the most critical. Your visit to Cameroon has an end date. The real question is: what happens the morning after you fly home?</p><p>Emmanuel, based in Lyon, has been managing his mother's care in Yaoundé's Nlongkak neighbourhood for over a year. His approach: a full-time professional caregiver on weekdays, with family covering weekends. <em>\"It took me a while to accept I couldn't handle everything from France. Since we got a professional in place, I actually sleep at night.\"</em></p><p>For long-term care to work after you leave, a few things are non-negotiable:</p><ul><li><strong>Appoint a family point of contact on the ground</strong> — someone who liaises between you, the caregiver and the doctor.</li><li><strong>Set up a regular reporting rhythm</strong>: weekly updates from the caregiver, a video call with your parent, and periodic check-ins with the treating physician.</li><li><strong>Have an emergency plan</strong>: which hospital, who calls, who covers initial costs via MTN MoMo or Orange Money while you arrange a transfer.</li></ul><p>You don't have to figure this out alone. <a href=\"/contact\">Contact GardeMalade Cameroun</a> and we'll work with you to build a care plan that holds — whether you're in Douala or on the other side of the world.</p>"
         },
         "image": null
       }
@@ -130,68 +130,68 @@
     "faq": [
       {
         "question": {
-          "fr": "Combien coûte un garde-malade à domicile au Cameroun pour un parent malade ?",
+          "fr": "Combien coûte un garde-malade à domicile au Cameroun pour accompagner un parent malade ?",
           "en": "How much does a home caregiver cost in Cameroon for a sick parent?"
         },
         "answer": {
-          "fr": "Le tarif d'un garde-malade à domicile au Cameroun varie selon les besoins et l'expérience du prestataire. En règle générale, comptez entre 10 000 et 18 000 FCFA pour une présence de jour (8h-20h), et entre 15 000 et 25 000 FCFA pour une garde de nuit à Douala ou Yaoundé. Ces prix peuvent être plus élevés si votre parent nécessite des soins médicaux techniques comme des injections ou des soins de plaie.",
-          "en": "Home caregiver costs in Cameroon depend on the level of care required and the professional's experience. Daytime care (8am to 8pm) typically runs between 10,000 and 25,000 FCFA in Douala or Yaoundé. Night shifts generally cost between 15,000 and 25,000 FCFA. Skilled nursing care — for wound management, injections or post-operative monitoring — will be priced at the higher end of this range."
+          "fr": "Les tarifs d'un garde-malade à domicile au Cameroun varient selon le niveau de soins requis, les horaires (jour ou nuit) et la ville. À Douala comme à Yaoundé, les fourchettes de prix diffèrent selon que le professionnel est auxiliaire de vie, infirmier ou garde-malade simple. Pour des chiffres précis et actualisés, consultez notre article dédié aux tarifs garde-malade à Douala, ou contactez-nous directement pour un devis adapté à votre situation.",
+          "en": "The cost of a professional home caregiver in Cameroon depends on the level of care needed, the hours covered (day or night shifts) and the city. Douala and Yaoundé have different rate structures depending on whether you need a nursing aide, a trained caregiver or a fully qualified nurse. For up-to-date pricing, check our dedicated article on caregiver costs in Douala, or contact us directly for a personalised quote."
         }
       },
       {
         "question": {
-          "fr": "Comment trouver un garde-malade fiable à Douala ou Yaoundé depuis l'étranger ?",
-          "en": "How can I find a reliable caregiver in Douala or Yaoundé from abroad?"
+          "fr": "Comment trouver un garde-malade fiable à Douala ou Yaoundé quand on est à l'étranger ?",
+          "en": "How can I find a reliable caregiver in Douala or Yaoundé when I'm living abroad?"
         },
         "answer": {
-          "fr": "La meilleure approche est de passer par un service structuré comme GardeMalade Cameroun, qui vérifie les antécédents et les qualifications des professionnels de santé. Évitez le recrutement informel via des groupes WhatsApp ou le bouche-à-oreille sans vérification : même si cela semble plus rapide, les risques sont réels. Contactez-nous en ligne avant votre départ — nous pouvons vous présenter des profils adaptés à la situation de votre parent.",
-          "en": "The safest approach is to work with a structured service like GardeMalade Cameroun, which screens and verifies all caregivers before placement. Avoid informal recruitment through WhatsApp groups without any background checks — it may seem faster, but the risks are significant. Reach out to us before your trip and we can match your parent with a suitable, vetted professional."
+          "fr": "La méthode la plus sûre est de passer par un service structuré comme GardeMalade Cameroun, qui vérifie les références, les qualifications et l'expérience des professionnels avant tout placement. Évitez les recrutements informels via les réseaux sociaux sans vérification. Vous pouvez tout organiser à distance — entretien en vidéo, contrat, paiement via Orange Money ou virement — avant même votre retour au Cameroun.",
+          "en": "The safest approach is to use a structured service like GardeMalade Cameroun, which verifies credentials, qualifications and experience before placing any professional. Avoid informal recruitment through social media without proper vetting. Everything can be arranged remotely — video interviews, contracts and payment via Orange Money or MTN MoMo — before you even travel back to Cameroon."
         }
       },
       {
         "question": {
           "fr": "Quelle est la différence entre un garde-malade et un auxiliaire de vie au Cameroun ?",
-          "en": "What is the difference between a garde-malade and a home care aide in Cameroon?"
+          "en": "What is the difference between a garde-malade and an auxiliaire de vie in Cameroon?"
         },
         "answer": {
-          "fr": "Un garde-malade assure une surveillance continue du patient — surtout la nuit ou lors de phases de convalescence — et peut effectuer certains soins de base. Un auxiliaire de vie intervient plutôt pour aider aux actes de la vie quotidienne : toilette, repas, déplacements, compagnie. Pour un parent malade avec des besoins médicaux précis, les deux rôles peuvent être complémentaires. GardeMalade Cameroun vous aide à identifier le bon profil selon la situation.",
-          "en": "A garde-malade (literally 'patient watcher') provides close, continuous monitoring — especially overnight or during acute recovery phases — and can assist with basic medical tasks. A home care aide focuses more on daily living support: bathing, meals, mobility and companionship. For a seriously ill parent, both roles can complement each other. We can help you determine the right combination for your family's situation."
+          "fr": "Un garde-malade assure une présence et une surveillance auprès du patient — il surveille l'état général, administre les médicaments prescrits et alerte en cas de problème. Un auxiliaire de vie va plus loin : il aide aussi pour les actes de la vie quotidienne comme la toilette, l'habillage, les repas et la mobilité. Pour un parent malade en convalescence ou en perte d'autonomie, l'auxiliaire de vie est souvent plus adapté.",
+          "en": "A garde-malade provides presence and monitoring — they watch over the patient, administer prescribed medication and alert the family or medical team if something changes. An auxiliaire de vie goes further: they also assist with daily living activities such as bathing, dressing, meals and mobility. For a parent recovering from illness or losing independence, an auxiliaire de vie is often the more comprehensive choice."
         }
       },
       {
         "question": {
-          "fr": "Est-ce possible d'organiser les soins de mon parent au Cameroun depuis la France ou le Canada ?",
-          "en": "Can I arrange care for my parent in Cameroon from France, Canada or the UK?"
+          "fr": "Est-ce qu'on peut organiser des soins à domicile au Cameroun depuis la France, le Canada ou le Royaume-Uni ?",
+          "en": "Can I arrange home care in Cameroon from France, Canada or the UK?"
         },
         "answer": {
-          "fr": "Oui, tout à fait. Vous pouvez organiser et financer les soins à distance via des outils comme WhatsApp pour le suivi quotidien, et Orange Money ou MTN MoMo pour les paiements. GardeMalade Cameroun travaille régulièrement avec des familles de la diaspora en France, au Canada et en Belgique. Vous nous décrivez la situation de votre parent par téléphone ou en ligne, nous sélectionnons le professionnel et assurons le démarrage — sans que vous ayez besoin d'être présent sur place.",
-          "en": "Absolutely. Many diaspora families in France, Canada, the UK and the US successfully arrange and manage home care in Cameroon entirely remotely. WhatsApp makes daily communication easy, and Orange Money or MTN MoMo handle payments without the fees of international bank transfers. Contact GardeMalade Cameroun online — we'll assess your parent's needs, match them with the right professional and get care started, all before you even book your flight."
+          "fr": "Oui, tout à fait. GardeMalade Cameroun travaille régulièrement avec des membres de la diaspora qui organisent les soins de leurs proches à distance. L'évaluation des besoins, la sélection du professionnel, la signature du contrat et le paiement peuvent tous se faire à distance — par vidéo, email et via Orange Money ou MTN MoMo. Contactez-nous via notre formulaire en ligne et nous vous rappelons dans les 24 heures.",
+          "en": "Yes, absolutely. GardeMalade Cameroun regularly works with diaspora members organising care for their relatives from abroad. The needs assessment, professional selection, contract signing and payment can all be handled remotely — via video call, email and through Orange Money or MTN MoMo. Simply fill out our online contact form and we'll get back to you within 24 hours."
         }
       },
       {
         "question": {
-          "fr": "Combien de temps avant mon arrivée au Cameroun dois-je organiser le garde-malade ?",
-          "en": "How far in advance should I arrange a caregiver before arriving in Cameroon?"
+          "fr": "Un parent camerounais soigné en France peut-il être remboursé par la sécurité sociale française ?",
+          "en": "Can a Cameroonian parent treated in France be reimbursed by French social security?"
         },
         "answer": {
-          "fr": "Idéalement, commencez les démarches deux à quatre semaines avant votre arrivée. Cela laisse le temps d'identifier le bon profil, de le vérifier, et éventuellement de faire une période d'essai supervisée par un proche sur place avant votre venue. Si la situation est urgente, GardeMalade Cameroun peut parfois mobiliser un professionnel en 48 à 72 heures — mais anticiper reste toujours préférable.",
-          "en": "Ideally, start the process two to four weeks before you arrive. This gives enough time to find and vet the right person, and even run a short trial period supervised by a local family member. If the situation is urgent, GardeMalade Cameroun can sometimes arrange care within 48 to 72 hours — but planning ahead always leads to better outcomes for your parent."
+          "fr": "Non. La convention bilatérale entre la France et le Cameroun ne prévoit pas la prise en charge des soins reçus en France pour un ressortissant camerounais assuré au Cameroun. Votre parent devra financer ses soins via ses propres ressources ou une assurance privée. Si vous envisagez un rapatriement médical, renseignez-vous auprès de son organisme d'assurance santé camerounais pour connaître les modalités de remboursement éventuelles.",
+          "en": "No. The bilateral agreement between France and Cameroon does not provide for reimbursement of medical expenses incurred in France for Cameroonian nationals insured under the Cameroonian system. Your parent would need to cover costs personally or through a private insurance policy. If you're considering medical repatriation, contact their Cameroonian health insurer directly to understand what, if any, coverage applies."
         }
       },
       {
         "question": {
-          "fr": "Comment payer un garde-malade au Cameroun depuis l'étranger ?",
-          "en": "How do I pay a caregiver in Cameroon from abroad?"
+          "fr": "Combien de temps à l'avance faut-il organiser un garde-malade avant de rentrer au Cameroun ?",
+          "en": "How far in advance should I book a caregiver before returning to Cameroon?"
         },
         "answer": {
-          "fr": "Le moyen le plus simple et le plus utilisé est le Mobile Money : Orange Money ou MTN MoMo. Vous effectuez un transfert international depuis votre application (Orange Money France, par exemple), et le montant est disponible en FCFA presque instantanément. Certaines familles utilisent aussi Western Union ou Wave. Notre article dédié sur le paiement des soins depuis l'étranger détaille toutes les étapes et les frais à prévoir.",
-          "en": "The most practical and widely used method is Mobile Money — either Orange Money or MTN MoMo. You can send funds internationally via the Orange Money app or MTN's international transfer service, and the recipient receives CFA francs almost instantly. Some families also use Western Union or Wave. Our dedicated guide on paying for care from abroad covers all the options and associated fees in detail."
+          "fr": "Idéalement, commencez les démarches au moins deux semaines avant votre retour. Cela laisse le temps de définir les besoins, sélectionner le bon professionnel et prévoir une période de transition. Dans les cas urgents, GardeMalade Cameroun peut mettre en place un professionnel en 48 à 72 heures à Douala et Yaoundé. Plus vous anticipez, plus le choix est large et la transition sereine pour votre parent.",
+          "en": "Ideally, start the process at least two weeks before you travel. This gives enough time to assess needs, select the right professional and plan a smooth handover. In urgent situations, GardeMalade Cameroun can place a qualified caregiver within 48 to 72 hours in Douala and Yaoundé. The more you plan ahead, the wider your options — and the calmer the transition for your parent."
         }
       }
     ],
     "conclusion": {
-      "fr": "<p>Préparer un retour Cameroun soins parent malade, c'est bien plus qu'acheter un billet d'avion. C'est anticiper, coordonner et surtout penser à l'après — parce que votre présence, aussi précieuse qu'elle soit, a une limite dans le temps. Le plus grand service que vous puissiez rendre à votre parent, c'est de lui assurer un accompagnement professionnel qui continue même quand vous êtes reparti.</p><p>GardeMalade Cameroun est là pour vous accompagner à chaque étape : évaluation des besoins à distance, sélection et vérification des garde-malades, mise en place du suivi et coordination avec votre famille restée au Cameroun. On est ensemble — et nous faisons tout pour que vous puissiez partir sereinement, en sachant que votre parent est entre de bonnes mains. <a href=\"/contact\">Contactez-nous dès aujourd'hui</a> pour une évaluation gratuite de la situation.</p>",
-      "en": "<p>Returning to Cameroon to care for a sick parent is one of the most meaningful things you can do — and one of the most challenging to manage well. The families who navigate it best are those who plan ahead: who arrange professional support before they land, define a clear handover before they leave, and stay connected through reliable caregivers and simple tools like WhatsApp and Mobile Money.</p><p>GardeMalade Cameroun works with diaspora families across France, Canada, the UK and beyond to make this happen smoothly. From remotely assessing your parent's needs to placing a vetted, experienced caregiver — we handle the logistics so you can focus on the moments that matter. <a href=\"/contact\">Get in touch with us today</a> for a free assessment. We're here, and we're ready to help.</p>"
+      "fr": "<p>Préparer son retour Cameroun pour soins parent malade, ce n'est pas chose facile — surtout quand on jongle entre sa vie à l'étranger, les émotions et les décisions à prendre à des milliers de kilomètres. Mais avec une organisation solide en amont, ce retour peut réellement faire la différence pour votre parent.</p><p>Évaluez les besoins médicaux avant de décoller. Prévoyez le budget avec des fourchettes réalistes en FCFA. Mettez en place un garde-malade ou un auxiliaire de vie dès votre arrivée — et surtout, préparez l'après pour que les soins ne s'arrêtent pas le jour de votre départ.</p><p>GardeMalade Cameroun accompagne les familles de la diaspora exactement dans ces situations : nous connaissons les hôpitaux, les quartiers, les prestataires de confiance à Douala comme à Yaoundé. On est ensemble. <a href=\"/contact\">Contactez-nous dès aujourd'hui</a> pour une évaluation gratuite et un plan de soins personnalisé — avant même d'acheter votre billet.</p>",
+      "en": "<p>Returning to Cameroon to care for a sick parent is one of the most demanding things you'll do — emotionally, logistically and financially. But it doesn't have to be chaotic. With the right preparation before you fly, your visit can be genuinely impactful rather than a week of firefighting.</p><p>Get the medical picture before you land. Set a realistic budget in CFA francs. Book a professional caregiver early — and most importantly, build a care plan that continues after you leave. That's the difference between a visit that helps and one that only delays the problem.</p><p>GardeMalade Cameroun works with diaspora families every day — people just like you, navigating this from London, Toronto, Paris and beyond. We know the hospitals, the neighbourhoods and the trusted professionals in Douala and Yaoundé. <a href=\"/contact\">Contact us today</a> for a free assessment and a care plan built around your timeline and your budget. You shouldn't have to do this alone.</p>"
     },
     "cta": {
       "text": {
@@ -203,76 +203,81 @@
   },
   "sources": [
     {
-      "title": "Des soins de santé spécialisés plus proches des populations au Cameroun",
-      "url": "https://www.afro.who.int/fr/countries/cameroon/news/des-soins-de-sante-specialises-plus-proches-des-populations-au-cameroun",
-      "org": "OMS / Bureau régional pour l'Afrique"
+      "title": "La start-up E-santé lance « Clinic Home », un hôpital virtuel visant à démocratiser la médecine à domicile au Cameroun",
+      "url": "https://www.investiraucameroun.com/sante/1209-18417-la-start-up-e-sante-lance-clinic-home-un-hopital-virtuel-visant-a-democratiser-la-medecine-a-domicile-au-cameroun",
+      "org": "Investir au Cameroun"
+    },
+    {
+      "title": "Soin d'un parent étranger en France — convention France-Cameroun",
+      "url": "https://forum-assures.ameli.fr/questions/1426778-soin-parent-etranger-france",
+      "org": "Ameli / Assurance Maladie France"
     }
   ],
   "related": [
-    "payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon",
-    "15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun",
-    "contrat-de-garde-malade-au-cameroun-pourquoi-c-est-important-et-que-doit-il-cont"
+    "diaspora-africaine-comment-veiller-sur-vos-parents-malades-au-cameroun-depuis-l-",
+    "combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence",
+    "soins-a-domicile-au-cameroun-combien-prevoir-pour-une-semaine-de-soins-post-oper"
   ],
   "schema": {
     "faq_items": [
       {
         "question": {
-          "fr": "Combien coûte un garde-malade à domicile au Cameroun pour un parent malade ?",
+          "fr": "Combien coûte un garde-malade à domicile au Cameroun pour accompagner un parent malade ?",
           "en": "How much does a home caregiver cost in Cameroon for a sick parent?"
         },
         "answer": {
-          "fr": "Le tarif d'un garde-malade à domicile au Cameroun varie selon les besoins et l'expérience du prestataire. En règle générale, comptez entre 10 000 et 18 000 FCFA pour une présence de jour (8h-20h), et entre 15 000 et 25 000 FCFA pour une garde de nuit à Douala ou Yaoundé. Ces prix peuvent être plus élevés si votre parent nécessite des soins médicaux techniques comme des injections ou des soins de plaie.",
-          "en": "Home caregiver costs in Cameroon depend on the level of care required and the professional's experience. Daytime care (8am to 8pm) typically runs between 10,000 and 25,000 FCFA in Douala or Yaoundé. Night shifts generally cost between 15,000 and 25,000 FCFA. Skilled nursing care — for wound management, injections or post-operative monitoring — will be priced at the higher end of this range."
+          "fr": "Les tarifs d'un garde-malade à domicile au Cameroun varient selon le niveau de soins requis, les horaires (jour ou nuit) et la ville. À Douala comme à Yaoundé, les fourchettes de prix diffèrent selon que le professionnel est auxiliaire de vie, infirmier ou garde-malade simple. Pour des chiffres précis et actualisés, consultez notre article dédié aux tarifs garde-malade à Douala, ou contactez-nous directement pour un devis adapté à votre situation.",
+          "en": "The cost of a professional home caregiver in Cameroon depends on the level of care needed, the hours covered (day or night shifts) and the city. Douala and Yaoundé have different rate structures depending on whether you need a nursing aide, a trained caregiver or a fully qualified nurse. For up-to-date pricing, check our dedicated article on caregiver costs in Douala, or contact us directly for a personalised quote."
         }
       },
       {
         "question": {
-          "fr": "Comment trouver un garde-malade fiable à Douala ou Yaoundé depuis l'étranger ?",
-          "en": "How can I find a reliable caregiver in Douala or Yaoundé from abroad?"
+          "fr": "Comment trouver un garde-malade fiable à Douala ou Yaoundé quand on est à l'étranger ?",
+          "en": "How can I find a reliable caregiver in Douala or Yaoundé when I'm living abroad?"
         },
         "answer": {
-          "fr": "La meilleure approche est de passer par un service structuré comme GardeMalade Cameroun, qui vérifie les antécédents et les qualifications des professionnels de santé. Évitez le recrutement informel via des groupes WhatsApp ou le bouche-à-oreille sans vérification : même si cela semble plus rapide, les risques sont réels. Contactez-nous en ligne avant votre départ — nous pouvons vous présenter des profils adaptés à la situation de votre parent.",
-          "en": "The safest approach is to work with a structured service like GardeMalade Cameroun, which screens and verifies all caregivers before placement. Avoid informal recruitment through WhatsApp groups without any background checks — it may seem faster, but the risks are significant. Reach out to us before your trip and we can match your parent with a suitable, vetted professional."
+          "fr": "La méthode la plus sûre est de passer par un service structuré comme GardeMalade Cameroun, qui vérifie les références, les qualifications et l'expérience des professionnels avant tout placement. Évitez les recrutements informels via les réseaux sociaux sans vérification. Vous pouvez tout organiser à distance — entretien en vidéo, contrat, paiement via Orange Money ou virement — avant même votre retour au Cameroun.",
+          "en": "The safest approach is to use a structured service like GardeMalade Cameroun, which verifies credentials, qualifications and experience before placing any professional. Avoid informal recruitment through social media without proper vetting. Everything can be arranged remotely — video interviews, contracts and payment via Orange Money or MTN MoMo — before you even travel back to Cameroon."
         }
       },
       {
         "question": {
           "fr": "Quelle est la différence entre un garde-malade et un auxiliaire de vie au Cameroun ?",
-          "en": "What is the difference between a garde-malade and a home care aide in Cameroon?"
+          "en": "What is the difference between a garde-malade and an auxiliaire de vie in Cameroon?"
         },
         "answer": {
-          "fr": "Un garde-malade assure une surveillance continue du patient — surtout la nuit ou lors de phases de convalescence — et peut effectuer certains soins de base. Un auxiliaire de vie intervient plutôt pour aider aux actes de la vie quotidienne : toilette, repas, déplacements, compagnie. Pour un parent malade avec des besoins médicaux précis, les deux rôles peuvent être complémentaires. GardeMalade Cameroun vous aide à identifier le bon profil selon la situation.",
-          "en": "A garde-malade (literally 'patient watcher') provides close, continuous monitoring — especially overnight or during acute recovery phases — and can assist with basic medical tasks. A home care aide focuses more on daily living support: bathing, meals, mobility and companionship. For a seriously ill parent, both roles can complement each other. We can help you determine the right combination for your family's situation."
+          "fr": "Un garde-malade assure une présence et une surveillance auprès du patient — il surveille l'état général, administre les médicaments prescrits et alerte en cas de problème. Un auxiliaire de vie va plus loin : il aide aussi pour les actes de la vie quotidienne comme la toilette, l'habillage, les repas et la mobilité. Pour un parent malade en convalescence ou en perte d'autonomie, l'auxiliaire de vie est souvent plus adapté.",
+          "en": "A garde-malade provides presence and monitoring — they watch over the patient, administer prescribed medication and alert the family or medical team if something changes. An auxiliaire de vie goes further: they also assist with daily living activities such as bathing, dressing, meals and mobility. For a parent recovering from illness or losing independence, an auxiliaire de vie is often the more comprehensive choice."
         }
       },
       {
         "question": {
-          "fr": "Est-ce possible d'organiser les soins de mon parent au Cameroun depuis la France ou le Canada ?",
-          "en": "Can I arrange care for my parent in Cameroon from France, Canada or the UK?"
+          "fr": "Est-ce qu'on peut organiser des soins à domicile au Cameroun depuis la France, le Canada ou le Royaume-Uni ?",
+          "en": "Can I arrange home care in Cameroon from France, Canada or the UK?"
         },
         "answer": {
-          "fr": "Oui, tout à fait. Vous pouvez organiser et financer les soins à distance via des outils comme WhatsApp pour le suivi quotidien, et Orange Money ou MTN MoMo pour les paiements. GardeMalade Cameroun travaille régulièrement avec des familles de la diaspora en France, au Canada et en Belgique. Vous nous décrivez la situation de votre parent par téléphone ou en ligne, nous sélectionnons le professionnel et assurons le démarrage — sans que vous ayez besoin d'être présent sur place.",
-          "en": "Absolutely. Many diaspora families in France, Canada, the UK and the US successfully arrange and manage home care in Cameroon entirely remotely. WhatsApp makes daily communication easy, and Orange Money or MTN MoMo handle payments without the fees of international bank transfers. Contact GardeMalade Cameroun online — we'll assess your parent's needs, match them with the right professional and get care started, all before you even book your flight."
+          "fr": "Oui, tout à fait. GardeMalade Cameroun travaille régulièrement avec des membres de la diaspora qui organisent les soins de leurs proches à distance. L'évaluation des besoins, la sélection du professionnel, la signature du contrat et le paiement peuvent tous se faire à distance — par vidéo, email et via Orange Money ou MTN MoMo. Contactez-nous via notre formulaire en ligne et nous vous rappelons dans les 24 heures.",
+          "en": "Yes, absolutely. GardeMalade Cameroun regularly works with diaspora members organising care for their relatives from abroad. The needs assessment, professional selection, contract signing and payment can all be handled remotely — via video call, email and through Orange Money or MTN MoMo. Simply fill out our online contact form and we'll get back to you within 24 hours."
         }
       },
       {
         "question": {
-          "fr": "Combien de temps avant mon arrivée au Cameroun dois-je organiser le garde-malade ?",
-          "en": "How far in advance should I arrange a caregiver before arriving in Cameroon?"
+          "fr": "Un parent camerounais soigné en France peut-il être remboursé par la sécurité sociale française ?",
+          "en": "Can a Cameroonian parent treated in France be reimbursed by French social security?"
         },
         "answer": {
-          "fr": "Idéalement, commencez les démarches deux à quatre semaines avant votre arrivée. Cela laisse le temps d'identifier le bon profil, de le vérifier, et éventuellement de faire une période d'essai supervisée par un proche sur place avant votre venue. Si la situation est urgente, GardeMalade Cameroun peut parfois mobiliser un professionnel en 48 à 72 heures — mais anticiper reste toujours préférable.",
-          "en": "Ideally, start the process two to four weeks before you arrive. This gives enough time to find and vet the right person, and even run a short trial period supervised by a local family member. If the situation is urgent, GardeMalade Cameroun can sometimes arrange care within 48 to 72 hours — but planning ahead always leads to better outcomes for your parent."
+          "fr": "Non. La convention bilatérale entre la France et le Cameroun ne prévoit pas la prise en charge des soins reçus en France pour un ressortissant camerounais assuré au Cameroun. Votre parent devra financer ses soins via ses propres ressources ou une assurance privée. Si vous envisagez un rapatriement médical, renseignez-vous auprès de son organisme d'assurance santé camerounais pour connaître les modalités de remboursement éventuelles.",
+          "en": "No. The bilateral agreement between France and Cameroon does not provide for reimbursement of medical expenses incurred in France for Cameroonian nationals insured under the Cameroonian system. Your parent would need to cover costs personally or through a private insurance policy. If you're considering medical repatriation, contact their Cameroonian health insurer directly to understand what, if any, coverage applies."
         }
       },
       {
         "question": {
-          "fr": "Comment payer un garde-malade au Cameroun depuis l'étranger ?",
-          "en": "How do I pay a caregiver in Cameroon from abroad?"
+          "fr": "Combien de temps à l'avance faut-il organiser un garde-malade avant de rentrer au Cameroun ?",
+          "en": "How far in advance should I book a caregiver before returning to Cameroon?"
         },
         "answer": {
-          "fr": "Le moyen le plus simple et le plus utilisé est le Mobile Money : Orange Money ou MTN MoMo. Vous effectuez un transfert international depuis votre application (Orange Money France, par exemple), et le montant est disponible en FCFA presque instantanément. Certaines familles utilisent aussi Western Union ou Wave. Notre article dédié sur le paiement des soins depuis l'étranger détaille toutes les étapes et les frais à prévoir.",
-          "en": "The most practical and widely used method is Mobile Money — either Orange Money or MTN MoMo. You can send funds internationally via the Orange Money app or MTN's international transfer service, and the recipient receives CFA francs almost instantly. Some families also use Western Union or Wave. Our dedicated guide on paying for care from abroad covers all the options and associated fees in detail."
+          "fr": "Idéalement, commencez les démarches au moins deux semaines avant votre retour. Cela laisse le temps de définir les besoins, sélectionner le bon professionnel et prévoir une période de transition. Dans les cas urgents, GardeMalade Cameroun peut mettre en place un professionnel en 48 à 72 heures à Douala et Yaoundé. Plus vous anticipez, plus le choix est large et la transition sereine pour votre parent.",
+          "en": "Ideally, start the process at least two weeks before you travel. This gives enough time to assess needs, select the right professional and plan a smooth handover. In urgent situations, GardeMalade Cameroun can place a qualified caregiver within 48 to 72 hours in Douala and Yaoundé. The more you plan ahead, the wider your options — and the calmer the transition for your parent."
         }
       }
     ]
