@@ -1,5 +1,31 @@
 [
   {
+    "slug": "payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon",
+    "date": "2026-12-14",
+    "title_fr": "Payer soins domicile Cameroun diaspora : Mobile Money et virement",
+    "title_en": "Pay home care Cameroon abroad: Mobile Money & bank transfer",
+    "description_fr": "Payer soins domicile Cameroun diaspora depuis l'étranger, c'est possible. Orange Money, MTN MoMo ou virement : découvrez toutes les options.",
+    "description_en": "Pay home care Cameroon abroad with ease. Orange Money, MTN MoMo or bank transfer — everything the diaspora needs to know to get started.",
+    "focus_keyword_fr": "payer soins domicile Cameroun diaspora",
+    "focus_keyword_en": "pay home care Cameroon abroad",
+    "category": "couts",
+    "tags": [
+      "diaspora",
+      "mobile-money",
+      "orange-money",
+      "mtn-momo",
+      "garde-malade",
+      "cameroun",
+      "paiement-international"
+    ],
+    "reading_time": 15,
+    "hero_src": "/blog/images/payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon.jpg",
+    "hero_alt_fr": "Personne de la diaspora qui paye soins domicile Cameroun diaspora via Mobile Money sur smartphone depuis l'étranger",
+    "hero_alt_en": "Diaspora member using smartphone to pay home care Cameroon abroad via Mobile Money",
+    "chapeau_fr": "Payer soins domicile Cameroun diaspora depuis Paris, Montréal ou Londres, ce n'est pas chose facile — surtout quand on doit jongler entre les fuseaux horaires et les applications de transfert d'argent. Que tu aies besoin de régler une garde-malade à Douala ou un auxiliaire de vie à Yaoundé, les solutions existent aujourd'hui pour envoyer l'argent vite, sans te ruiner en frais bancaires.",
+    "chapeau_en": "Trying to pay home care Cameroon abroad while managing your own life in the UK, US or Canada can feel overwhelming — especially when your parent is recovering after surgery and every day counts. The good news is that sending money for home care in Cameroon has never been easier, with Mobile Money and international transfers now widely available."
+  },
+  {
     "slug": "rentrer-au-cameroun-pour-s-occuper-d-un-parent-malade-conseils-pour-preparer-vot",
     "date": "2026-12-12",
     "title_fr": "Retour Cameroun soins parent malade : préparez votre voyage",
@@ -169,31 +195,6 @@
     "hero_alt_en": "Caregiver providing post-operative home care in Douala, Cameroon",
     "chapeau_fr": "Les soins post-opératoires à domicile au Cameroun, c'est un sujet que beaucoup de familles découvrent dans l'urgence — le jour même de la sortie de l'hôpital. Ton proche vient d'être opéré à l'Hôpital Général de Douala ou au CHU de Yaoundé, et on te dit qu'il peut rentrer chez lui, mais qu'il faudra assurer le suivi chirurgical à domicile. Ce n'est pas chose facile, surtout quand on n'a pas les bons repères sur ce que doit vraiment savoir faire un garde-malade compétent.",
     "chapeau_en": "If your loved one has just had surgery in Cameroon and is heading home to recover, you're probably asking yourself: who will look after them properly? Post-operative home care in Cameroon is something many families — especially those managing things from abroad — have to figure out very quickly. This guide will walk you through exactly what a qualified caregiver must know, so you can make a confident, informed decision."
-  },
-  {
-    "slug": "payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon",
-    "date": "2026-11-15",
-    "title_fr": "Payer soins domicile Cameroun diaspora : guide complet",
-    "title_en": "Pay home care Cameroon abroad: complete payment guide",
-    "description_fr": "Payer soins domicile Cameroun diaspora depuis la France ou le Canada : Orange Money, MTN MoMo, virement bancaire. Tout ce qu'il faut savoir.",
-    "description_en": "Pay home care Cameroon abroad from the UK, US or France: Orange Money, MTN MoMo, bank transfer. Everything you need to know.",
-    "focus_keyword_fr": "payer soins domicile Cameroun diaspora",
-    "focus_keyword_en": "pay home care Cameroon abroad",
-    "category": "couts",
-    "tags": [
-      "garde-malade",
-      "cameroun",
-      "diaspora",
-      "mobile-money",
-      "paiement",
-      "soins-domicile"
-    ],
-    "reading_time": 14,
-    "hero_src": "/blog/images/payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon.jpg",
-    "hero_alt_fr": "Personne de la diaspora payant les soins domicile Cameroun diaspora via Orange Money sur smartphone",
-    "hero_alt_en": "Diaspora member using Mobile Money to pay home care Cameroon abroad on a smartphone",
-    "chapeau_fr": "Payer soins domicile Cameroun diaspora, c'est le défi concret que vivent chaque semaine des milliers de familles entre Paris, Montréal ou Londres et Douala ou Yaoundé. Orange Money, MTN MoMo, virement SWIFT : chaque option a ses avantages, ses délais et ses frais — et se tromper peut retarder les soins de ton parent. Ce guide te donne les clés pour envoyer l'argent vite, sans mauvaise surprise.",
-    "chapeau_en": "If you're trying to pay home care Cameroon abroad — whether you're based in London, Toronto or Houston — you already know that sending money back home is rarely straightforward. Between Mobile Money fees, bank transfer delays and time zone differences, organizing care for a parent in Douala or Yaoundé requires some planning. This guide walks you through every option so your loved one gets the care they need without unnecessary waiting."
   },
   {
     "slug": "assurance-maladie-et-couverture-sante-au-cameroun-tout-comprendre-pour-votre-fam",
