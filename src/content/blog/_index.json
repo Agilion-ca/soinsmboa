@@ -1,5 +1,29 @@
 [
   {
+    "slug": "alimentation-et-nutrition-des-personnes-agees-malades-au-cameroun-guide-pour-les",
+    "date": "2026-12-25",
+    "title_fr": "Nutrition personnes âgées Cameroun aidants : guide complet",
+    "title_en": "Elderly nutrition Cameroon caregiver: the complete guide",
+    "description_fr": "Nutrition personnes âgées Cameroun aidants : conseils pratiques, aliments adaptés et erreurs à éviter. Prenez soin de vos proches. Nos conseils.",
+    "description_en": "Elderly nutrition Cameroon caregiver guide: practical advice, adapted meals and common mistakes to avoid. Care better for your loved ones.",
+    "focus_keyword_fr": "nutrition personnes âgées Cameroun aidants",
+    "focus_keyword_en": "elderly nutrition Cameroon caregiver",
+    "category": "sante_personnes_agees",
+    "tags": [
+      "garde-malade",
+      "cameroun",
+      "nutrition",
+      "personnes-agees",
+      "aidants"
+    ],
+    "reading_time": 15,
+    "hero_src": "/blog/images/alimentation-et-nutrition-des-personnes-agees-malades-au-cameroun-guide-pour-les.jpg",
+    "hero_alt_fr": "Auxiliaire de vie aidant une personne âgée malade à manger à domicile à Douala, nutrition personnes âgées Cameroun aidants",
+    "hero_alt_en": "Home caregiver helping a sick elderly person eat at home in Douala, elderly nutrition Cameroon caregiver",
+    "chapeau_fr": "La nutrition personnes âgées Cameroun aidants, c'est un sujet qu'on sous-estime souvent — jusqu'au jour où ton parent refuse de manger ou perd du poids de façon inquiétante. L'alimentation des seniors malades est pourtant l'un des piliers les moins visibles du soin à domicile, et ce guide est fait pour t'aider à y voir clair, avec des conseils concrets adaptés à notre réalité camerounaise.",
+    "chapeau_en": "If you're caring for an elderly parent in Cameroon — whether you're there in person or coordinating from abroad — elderly nutrition is one of the first things that gets complicated when health declines. This caregiver guide brings you practical, realistic advice grounded in the Cameroonian context, so you can make the right decisions for your loved one."
+  },
+  {
     "slug": "15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun",
     "date": "2026-12-21",
     "title_fr": "Recruter un garde-malade au Cameroun : 15 questions clés",
@@ -318,30 +342,6 @@
     "hero_alt_en": "Family signing a caregiver contract Cameroon with a home care professional in Douala",
     "chapeau_fr": "Tu cherches un garde-malade à Douala ou à Yaoundé pour un parent malade, et on t'a dit que le contrat garde-malade Cameroun c'est juste une formalité ? Je ne vais pas te mentir — c'est faux, et cette erreur coûte cher à beaucoup de familles. Un accord soins à domicile clair, signé par les deux parties, protège autant le soignant que la famille, et permet d'éviter des conflits qui viennent s'ajouter à une situation déjà difficile.",
     "chapeau_en": "If you're arranging home care for a parent in Cameroon — whether you're based in Douala, Yaoundé, or calling from London or Toronto — you need to know about the caregiver contract Cameroon families too often overlook. A clear home care agreement isn't just paperwork: it's the foundation of a trustworthy, conflict-free caregiving relationship. Here's why it matters and exactly what it should contain."
-  },
-  {
-    "slug": "alimentation-et-nutrition-des-personnes-agees-malades-au-cameroun-guide-pour-les",
-    "date": "2026-10-19",
-    "title_fr": "Nutrition personnes âgées Cameroun aidants : guide complet",
-    "title_en": "Elderly Nutrition Cameroon Caregiver: A Complete Guide",
-    "description_fr": "Nutrition personnes âgées Cameroun aidants : conseils pratiques sur l'alimentation, les carences et le rôle de l'aidant à domicile. Nos conseils.",
-    "description_en": "Elderly nutrition Cameroon caregiver guide: practical advice on diet, deficiencies and home care support in Douala and Yaoundé. All you need to know.",
-    "focus_keyword_fr": "nutrition personnes âgées Cameroun aidants",
-    "focus_keyword_en": "elderly nutrition Cameroon caregiver",
-    "category": "sante_personnes_agees",
-    "tags": [
-      "garde-malade",
-      "cameroun",
-      "personnes-agees",
-      "nutrition",
-      "aidant-familial"
-    ],
-    "reading_time": 16,
-    "hero_src": "/blog/images/alimentation-et-nutrition-des-personnes-agees-malades-au-cameroun-guide-pour-les.jpg",
-    "hero_alt_fr": "Auxiliaire de vie aidant une personne âgée malade à bien manger — nutrition personnes âgées Cameroun aidants à domicile à Douala",
-    "hero_alt_en": "Home caregiver helping a sick elderly person eat well — elderly nutrition Cameroon caregiver support at home in Douala",
-    "chapeau_fr": "La nutrition personnes âgées Cameroun aidants, c'est un sujet qu'on ne prend pas toujours au sérieux — jusqu'au jour où le médecin signale une perte de poids alarmante ou une fatigue qui ne passe plus. Que tu t'occupes d'un parent à Douala ou que tu gères tout depuis la France, bien nourrir une personne âgée malade, ce n'est pas chose facile : les besoins changent, l'appétit baisse, et les ressources locales en diététique restent limitées. Ce guide est fait pour toi.",
-    "chapeau_en": "Elderly nutrition in Cameroon is one of those topics that doesn't get enough attention — until a doctor flags worrying weight loss or persistent fatigue in your aging parent. Whether you're a hands-on family caregiver in Yaoundé or managing care remotely from London, understanding how to feed a sick elderly person well is one of the most important things you can do. This guide breaks it down simply and practically."
   },
   {
     "slug": "financer-les-soins-de-sante-d-un-parent-au-cameroun-depuis-la-france-options-et-",

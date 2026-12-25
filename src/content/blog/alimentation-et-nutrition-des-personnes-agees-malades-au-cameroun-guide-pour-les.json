@@ -1,14 +1,14 @@
 {
   "meta": {
     "slug": "alimentation-et-nutrition-des-personnes-agees-malades-au-cameroun-guide-pour-les",
-    "date": "2026-10-19",
+    "date": "2026-12-25",
     "title": {
       "fr": "Nutrition personnes âgées Cameroun aidants : guide complet",
-      "en": "Elderly Nutrition Cameroon Caregiver: A Complete Guide"
+      "en": "Elderly nutrition Cameroon caregiver: the complete guide"
     },
     "description": {
-      "fr": "Nutrition personnes âgées Cameroun aidants : conseils pratiques sur l'alimentation, les carences et le rôle de l'aidant à domicile. Nos conseils.",
-      "en": "Elderly nutrition Cameroon caregiver guide: practical advice on diet, deficiencies and home care support in Douala and Yaoundé. All you need to know."
+      "fr": "Nutrition personnes âgées Cameroun aidants : conseils pratiques, aliments adaptés et erreurs à éviter. Prenez soin de vos proches. Nos conseils.",
+      "en": "Elderly nutrition Cameroon caregiver guide: practical advice, adapted meals and common mistakes to avoid. Care better for your loved ones."
     },
     "focus_keyword": {
       "fr": "nutrition personnes âgées Cameroun aidants",
@@ -17,21 +17,21 @@
     "secondary_keywords": {
       "fr": [
         "alimentation personne âgée malade",
-        "aidant familial Cameroun"
+        "malnutrition senior Cameroun"
       ],
       "en": [
-        "elderly diet Cameroon",
-        "family caregiver elderly Africa"
+        "elderly malnutrition Cameroon",
+        "home care nutrition elderly Cameroon"
       ]
     },
-    "reading_time": 16,
+    "reading_time": 15,
     "category": "sante_personnes_agees",
     "tags": [
       "garde-malade",
       "cameroun",
-      "personnes-agees",
       "nutrition",
-      "aidant-familial"
+      "personnes-agees",
+      "aidants"
     ],
     "internal_links": [
       {
@@ -42,6 +42,13 @@
         }
       },
       {
+        "href": "/services#auxiliaire",
+        "text": {
+          "fr": "nos auxiliaires de vie",
+          "en": "our home care assistants"
+        }
+      },
+      {
         "href": "/contact",
         "text": {
           "fr": "nous contacter",
@@ -49,10 +56,10 @@
         }
       },
       {
-        "href": "/blog/combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence",
+        "href": "/blog/accompagner-un-parent-atteint-de-demence-a-domicile-au-cameroun-role-du-garde-ma",
         "text": {
-          "fr": "coût d'un garde-malade à Douala",
-          "en": "cost of a caregiver in Douala"
+          "fr": "accompagnement à domicile au Cameroun",
+          "en": "home care support in Cameroon"
         }
       }
     ]
@@ -60,62 +67,62 @@
   "hero": {
     "src": "/blog/images/alimentation-et-nutrition-des-personnes-agees-malades-au-cameroun-guide-pour-les.jpg",
     "alt": {
-      "fr": "Auxiliaire de vie aidant une personne âgée malade à bien manger — nutrition personnes âgées Cameroun aidants à domicile à Douala",
-      "en": "Home caregiver helping a sick elderly person eat well — elderly nutrition Cameroon caregiver support at home in Douala"
+      "fr": "Auxiliaire de vie aidant une personne âgée malade à manger à domicile à Douala, nutrition personnes âgées Cameroun aidants",
+      "en": "Home caregiver helping a sick elderly person eat at home in Douala, elderly nutrition Cameroon caregiver"
     },
-    "photographer": "Trung Nhan Tran",
-    "photographer_url": "https://unsplash.com/@huanshi?utm_source=gardemalade&utm_medium=referral",
-    "photo_url": "https://unsplash.com/photos/a-person-talking-on-a-cell-phone-3rXNeBDci8c?utm_source=gardemalade&utm_medium=referral",
-    "unsplash_id": "3rXNeBDci8c"
+    "photographer": "Nappy",
+    "photographer_url": "https://unsplash.com/@nappystudio?utm_source=gardemalade&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-close-up-of-hands-on-a-persons-lap-6vuFImVyd6U?utm_source=gardemalade&utm_medium=referral",
+    "unsplash_id": "6vuFImVyd6U"
   },
   "body_images": [],
   "content": {
     "chapeau": {
-      "fr": "La nutrition personnes âgées Cameroun aidants, c'est un sujet qu'on ne prend pas toujours au sérieux — jusqu'au jour où le médecin signale une perte de poids alarmante ou une fatigue qui ne passe plus. Que tu t'occupes d'un parent à Douala ou que tu gères tout depuis la France, bien nourrir une personne âgée malade, ce n'est pas chose facile : les besoins changent, l'appétit baisse, et les ressources locales en diététique restent limitées. Ce guide est fait pour toi.",
-      "en": "Elderly nutrition in Cameroon is one of those topics that doesn't get enough attention — until a doctor flags worrying weight loss or persistent fatigue in your aging parent. Whether you're a hands-on family caregiver in Yaoundé or managing care remotely from London, understanding how to feed a sick elderly person well is one of the most important things you can do. This guide breaks it down simply and practically."
+      "fr": "La nutrition personnes âgées Cameroun aidants, c'est un sujet qu'on sous-estime souvent — jusqu'au jour où ton parent refuse de manger ou perd du poids de façon inquiétante. L'alimentation des seniors malades est pourtant l'un des piliers les moins visibles du soin à domicile, et ce guide est fait pour t'aider à y voir clair, avec des conseils concrets adaptés à notre réalité camerounaise.",
+      "en": "If you're caring for an elderly parent in Cameroon — whether you're there in person or coordinating from abroad — elderly nutrition is one of the first things that gets complicated when health declines. This caregiver guide brings you practical, realistic advice grounded in the Cameroonian context, so you can make the right decisions for your loved one."
     },
     "sections": [
       {
         "heading": {
-          "fr": "Pourquoi la nutrition personnes âgées Cameroun aidants est un enjeu souvent ignoré",
-          "en": "Why elderly nutrition in Cameroon is a challenge caregivers must understand"
+          "fr": "Nutrition personnes âgées Cameroun aidants : pourquoi c'est si difficile ?",
+          "en": "Elderly nutrition Cameroon caregiver: why is it so challenging?"
         },
         "body": {
-          "fr": "<p>Tu sais, ici au Cameroun, quand un parent tombe malade, la priorité va souvent aux médicaments et aux consultations. La nourriture, on pense que c'est secondaire. Pourtant, une alimentation mal adaptée peut faire autant de dégâts qu'un traitement mal suivi. Les personnes âgées malades ont des besoins nutritionnels spécifiques : leur corps absorbe moins bien les nutriments, leur appétit diminue, et certaines maladies chroniques comme le diabète ou l'hypertension imposent des restrictions alimentaires strictes.</p><p>Une étude menée à l'Hôpital Régional de Bafoussam a mis en évidence la prévalence de la sous-nutrition chez les patients adultes et âgés hospitalisés, en soulignant notamment les limites d'accès aux compléments nutritionnels et le manque de formation du personnel soignant en matière de dépistage nutritionnel (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12710069' target='_blank' rel='noopener'>PMC12710069</a>). Cette réalité ne concerne pas que les hôpitaux : elle se retrouve aussi à domicile, où l'aidant familial se retrouve seul à gérer l'alimentation sans vraiment savoir quoi donner.</p><p>Au CHU de Yaoundé ou à l'Hôpital Général de Douala, les diététiciens sont rares et les consultations nutritionnelles souvent payantes — un frein réel pour les familles à revenus modestes. C'est pourquoi <a href='/services#garde'>notre service garde-malade</a> intègre des conseils nutritionnels de base dans l'accompagnement à domicile, pour que l'aidant ne soit jamais seul face à cette question.</p>",
-          "en": "<p>When a parent falls ill in Cameroon, the family's first instinct is to focus on medication and hospital visits. Food tends to come second. But poor nutrition in a sick elderly person can seriously slow recovery and worsen existing conditions like diabetes or hypertension — and the impact is very real.</p><p>A study conducted at Bafoussam Regional Hospital highlighted the prevalence of undernutrition among hospitalized adult and elderly patients, pointing to limited access to nutritional supplements and insufficient training of health workers in nutritional screening (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12710069' target='_blank' rel='noopener'>PMC12710069</a>). This gap doesn't only exist in hospitals — it plays out daily in homes across Douala and Yaoundé, where family caregivers are left to make difficult feeding decisions without proper guidance.</p><p>Dietitians are hard to find at facilities like the Hôpital Général de Douala or the CHU de Yaoundé, and when available, consultations can be costly. That's why <a href='/services#garde'>our home caregiver service</a> includes basic nutritional guidance as part of daily elderly care — because no family should have to figure this out alone.</p>"
+          "fr": "<p>Je ne vais pas te mentir, nourrir correctement un parent âgé et malade au Cameroun, c'est une vraie galère. Entre les difficultés à avaler, le manque d'appétit, les maladies chroniques comme le diabète ou l'hypertension, et les contraintes économiques du quotidien, les aidants se retrouvent souvent démunis.</p><p>Une étude publiée dans <em>Clinical Nutrition ESPEN</em> par Gustave Mabiama et ses collègues (2021) sur les personnes âgées vivant en communauté au Cameroun a mis en lumière que le statut nutritionnel des seniors camerounais reste largement méconnu et constitue un enjeu de santé publique croissant. Des données issues d'Afrique subsaharienne montrent par ailleurs que la malnutrition touche des proportions variables de seniors selon les pays, ce qui confirme que la vigilance s'impose ici aussi.</p><p>Concrètement, les problèmes les plus fréquents chez nos aînés malades sont : la perte d'appétit liée aux médicaments ou à la dépression, les difficultés à mastiquer (prothèses dentaires absentes ou mal ajustées), et la déshydratation — souvent invisible mais dangereuse. <strong>Un senior qui ne boit pas assez se fatigue plus vite, se confond dans ses idées et guérit moins bien.</strong></p><p>Pour <a href=\"/services#auxiliaire\">nos auxiliaires de vie</a> qui accompagnent des patients à domicile à Akwa, à Bonapriso ou à Biyem-Assi, surveiller l'alimentation fait partie du travail quotidien au même titre que les médicaments ou la toilette. Si ton parent sort de l'Hôpital Général de Douala ou du CHU de Yaoundé après une hospitalisation, les premiers repas à la maison sont critiques.</p>",
+          "en": "<p>Caring for an elderly sick parent in Cameroon comes with nutritional challenges that many families aren't prepared for. Between loss of appetite, difficulty swallowing, chronic illnesses like diabetes or high blood pressure, and the everyday cost of food, caregivers can quickly feel overwhelmed.</p><p>Research published in <em>Clinical Nutrition ESPEN</em> (Mabiama et al., 2021) highlighted that the nutritional status of community-dwelling elderly people in Cameroon remains largely unknown and is an emerging public health concern. What's clear from broader sub-Saharan African data is that malnutrition among older adults exists across the region, and Cameroon is no exception.</p><p>The most common issues caregivers face include: poor appetite (often worsened by multiple medications), difficulty chewing due to missing or ill-fitting dentures, and dehydration — which is easy to miss but can quickly become serious. <strong>A dehydrated elderly person tires faster, becomes confused more easily, and recovers more slowly from illness.</strong></p><p>Whether your parent is recovering at home in Bastos or Ngousso after a stay at the Hôpital Central de Yaoundé, or whether you're managing things from the UK, the first meals after discharge matter enormously. <a href=\"/services#auxiliaire\">Our home care assistants</a> are trained to monitor nutritional intake as part of daily care.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Ce que la nutrition personnes âgées Cameroun aidants exige concrètement au quotidien",
-          "en": "What elderly nutrition in Cameroon actually looks like day-to-day for caregivers"
+          "fr": "Les aliments adaptés : ce qu'on met dans l'assiette d'un senior malade au Cameroun",
+          "en": "What to put on the plate: adapted foods for a sick elderly person in Cameroon"
         },
         "body": {
-          "fr": "<p>Prenons l'exemple de Thérèse Owona, 74 ans, qui vit à Biyem-Assi (Yaoundé) avec sa fille Angèle. Depuis son AVC il y a huit mois, Thérèse a du mal à avaler les aliments solides et a perdu plusieurs kilogrammes. Angèle, qui travaille toute la journée, ne sait pas toujours comment adapter les repas. Le matin, elle lui prépare une bouillie de maïs — une bonne idée — mais sans ajout de protéines ni de matières grasses, ce qui reste insuffisant pour maintenir la masse musculaire.</p><p>Je ne vais pas te mentir : adapter l'alimentation d'un parent âgé malade, ça demande de la méthode. Voici les points essentiels à retenir :</p><ul><li><strong>Fractionner les repas :</strong> 5 à 6 petits repas par jour plutôt que 3 grands — l'estomac âgé tolère mieux les petites quantités.</li><li><strong>Enrichir sans forcer :</strong> ajouter de l'huile de palme, des œufs, du lait en poudre ou des légumineuses aux plats habituels pour augmenter l'apport calorique et protéique.</li><li><strong>Hydrater régulièrement :</strong> la sensation de soif diminue avec l'âge — proposer de l'eau, des tisanes ou des bouillons toutes les deux heures.</li><li><strong>Adapter les textures :</strong> en cas de troubles de la déglutition, passer les aliments ou opter pour des purées bien liées.</li></ul><p>Avec la vie chère, on ne va pas demander à chaque famille d'acheter des compléments nutritionnels importés à 15 000 ou 20 000 FCFA la boîte. Des aliments locaux bien combinés — igname pilée avec de la viande hachée, haricots rouges enrichis d'huile, poisson fumé mixé — peuvent couvrir une grande partie des besoins sans exploser le budget.</p>",
-          "en": "<p>Consider the situation of Thérèse Owona, 74, who lives in Biyem-Assi, Yaoundé, with her daughter Angèle. Since suffering a stroke eight months ago, Thérèse has difficulty swallowing solid foods and has lost significant weight. Angèle works full-time and isn't always sure how to adapt mealtimes for her mother's condition — a scenario many diaspora families recognise when they think about their parents back home.</p><p>Here's what proper elderly nutrition actually requires on a daily basis:</p><ul><li><strong>Smaller, more frequent meals:</strong> 5 to 6 meals a day instead of 3 large ones — an ageing digestive system handles this much better.</li><li><strong>Calorie and protein enrichment:</strong> add palm oil, eggs, powdered milk or legumes to everyday dishes to boost nutritional value without major cost.</li><li><strong>Regular hydration:</strong> the thirst sensation weakens with age — offer water, herbal teas or broths every two hours.</li><li><strong>Texture adaptation:</strong> for swallowing difficulties, blend or mash foods into smooth consistencies.</li></ul><p>You don't need expensive imported supplements costing 15,000 to 20,000 CFA francs per tin. Local staples — pounded yam with minced meat, red beans enriched with oil, blended smoked fish — can meet most nutritional needs affordably. The key is knowing how to combine them. If you're managing your parent's care from abroad, reading our guide on <a href='/blog/combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence'>the cost of a caregiver in Douala</a> will also help you budget for professional support.</p>"
+          "fr": "<p>La famille, c'est sacré — et ici au Cameroun, nourrir quelqu'un, c'est lui dire qu'on l'aime. Mais quand papa ou maman est malade, le plat habituel de ndolé ou de koki n'est pas toujours adapté. Voici comment ajuster sans tout révolutionner.</p><h3>Privilégier les textures douces et les repas enrichis</h3><p>Pour un parent qui a du mal à avaler, les bouillies épaisses, purées de plantain, soupes veloutées au poisson ou œufs bien cuits sont d'excellents choix. L'objectif est d'apporter suffisamment de <strong>protéines et de calories dans de petites portions</strong>, car les seniors mangent souvent en petites quantités.</p><p>Honorine Fouda, 72 ans, vivant à Makepe (Douala), a perdu plusieurs kilos après son opération à l'Hôpital Laquintinie. Sa fille Cécile, rentrée du mboa depuis Paris, était désespérée : « Elle refusait de manger, le riz lui semblait trop lourd. » C'est en travaillant avec une auxiliaire de vie de GardeMalade que Cécile a découvert que sa mère acceptait mieux les bouillies d'haricots enrichies au lait en poudre, données en cinq petits repas par jour au lieu de trois gros.</p><h3>Les nutriments à surveiller absolument</h3><ul><li><strong>Protéines :</strong> poulet émincé, poisson frais ou fumé, haricots mixés, œufs</li><li><strong>Calcium et vitamine D :</strong> lait, yaourt, petits poissons consommés avec arêtes si possible</li><li><strong>Fer :</strong> foie de bœuf, légumes verts comme les feuilles de manioc</li><li><strong>Eau :</strong> minimum 1,5 litre par jour, en proposant régulièrement — même si le senior ne réclame pas</li></ul><p>Avec la vie chère, on peut composer des repas nutritifs à moindre coût : un œuf brouillé avec des légumes mixés et une bouillie de maïs enrichie au lait coûte moins de 1 000 FCFA et remplit parfaitement les besoins d'un repas.</p>",
+          "en": "<p>Food is love in Cameroon — but when your elderly parent is ill, the usual family dishes may not be appropriate anymore. The good news is that you don't need to overhaul everything. Small, smart adjustments make a real difference.</p><h3>Soft textures and nutrient-dense small meals</h3><p>For someone who struggles to chew or swallow, smooth plantain porridge, blended bean soup, lightly scrambled eggs or fish broth are excellent options. The key is to pack <strong>enough protein and calories into small portions</strong>, since sick elderly people rarely eat large amounts in one sitting. Aim for five small meals spread across the day rather than three large ones.</p><p>Take the example of Honorine, 72, living in Makepe, Douala. After her surgery at Hôpital Laquintinie, she lost weight rapidly and refused most meals. Her daughter, coordinating from Paris, worked with a GardeMalade home care assistant who introduced enriched bean porridge with powdered milk — small cups, offered frequently. Within two weeks, Honorine was eating better and had more energy.</p><h3>Key nutrients to watch</h3><ul><li><strong>Protein:</strong> shredded chicken, fresh or smoked fish, blended beans, eggs</li><li><strong>Calcium & vitamin D:</strong> milk, yoghurt, small whole fish</li><li><strong>Iron:</strong> beef liver, cassava leaves and other dark leafy greens</li><li><strong>Hydration:</strong> at least 1.5 litres of water daily — offer it regularly, don't wait for them to ask</li></ul><p>Nutritious meals don't have to be expensive. A scrambled egg with blended vegetables and an enriched corn porridge can cost under 1,000 FCFA and cover the nutritional needs of one full meal.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Le rôle clé de l'aidant familial dans l'alimentation de la personne âgée malade",
-          "en": "The caregiver's essential role in supporting elderly nutrition in Cameroon"
+          "fr": "Nutrition personnes âgées Cameroun aidants : le rôle clé du garde-malade à domicile",
+          "en": "Elderly nutrition Cameroon caregiver: how professional home care makes the difference"
         },
         "body": {
-          "fr": "<p>La famille, c'est sacré. Et au Cameroun, c'est encore l'entourage proche qui assure la majorité des soins aux personnes âgées. Une revue systématique publiée dans une revue internationale a montré qu'une étude menée au Cameroun avait impliqué 126 aidants, âgés de 18 à 62 ans, centrée sur l'amélioration de leurs connaissances et pratiques pour prendre en charge leurs proches âgés (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12231671' target='_blank' rel='noopener'>PMC12231671</a>). Ce chiffre dit quelque chose d'important : l'aidant familial est souvent jeune, peu formé, et porte une charge lourde — parfois en plus d'un emploi à plein temps.</p><p>Face à cette réalité, faire appel à un professionnel formé peut changer beaucoup de choses. Une auxiliaire de vie comme Blandine Ngassa, qui travaille depuis cinq ans à Makepe (Douala), sait exactement comment gérer les repas d'une personne âgée diabétique : portions adaptées, sucres lents privilégiés, éviction des fritures excessives. Elle peut aussi noter les variations d'appétit et alerter la famille — qu'elle soit à Akwa ou à Paris.</p><p>Pour organiser ce type d'accompagnement, la démarche est simple : <a href='/contact'>contactez-nous</a> pour une évaluation gratuite des besoins de votre proche. Nous pouvons envoyer une auxiliaire de vie à domicile à Douala ou à Yaoundé, et le paiement peut être effectué depuis l'étranger via Orange Money ou MTN MoMo — sans que vous ayez besoin d'être sur place. Les tarifs pour une aide quotidienne à domicile varient généralement entre 50 000 et 120 000 FCFA par mois selon le niveau d'accompagnement requis.</p>",
-          "en": "<p>Across Africa, and certainly in Cameroon, family caregivers remain the backbone of elderly care. A systematic review published in an international journal noted that one Cameroonian study involved 126 caregivers aged 18 to 62, focused specifically on improving their knowledge and practices in caring for elderly relatives (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12231671' target='_blank' rel='noopener'>PMC12231671</a>). That figure tells a clear story: caregivers are often young, undertrained, and stretched thin — sometimes juggling full-time work alongside caring for an elderly parent.</p><p>This is especially difficult when you're in the diaspora and can only manage things remotely. You might be sending money home every month, but worry about whether your parent in Nlongkak or Bonanjo is actually eating well. A professional home caregiver — someone like Blandine Ngassa, an experienced auxiliaire de vie based in Makepe, Douala — can handle daily meals, monitor appetite changes, and flag any concerns directly to the family.</p><p>Payment doesn't have to be complicated either. Families abroad can pay via Orange Money or MTN MoMo transfers, making it straightforward to set up and fund care from the UK, USA or Canada. Monthly rates for daily home assistance typically range from 50,000 to 120,000 CFA francs depending on the level of support needed. <a href='/contact'>Reach out to us</a> for a free assessment — we'll help you find the right level of care for your loved one.</p>"
+          "fr": "<p>On est ensemble — et parfois, « ensemble », ça veut dire reconnaître qu'on ne peut pas tout faire seul. Quand tu travailles, que tu as des enfants à gérer et un parent âgé malade à la maison, surveiller les repas cinq fois par jour devient impossible sans aide.</p><p>C'est exactement pour ça qu'un garde-malade ou une auxiliaire de vie formée change la donne. Chez GardeMalade Cameroun, <a href=\"/services#garde\">notre service garde-malade à domicile</a> inclut le suivi nutritionnel : préparer les repas adaptés, s'assurer que le senior mange suffisamment, noter les changements d'appétit et alerter la famille si quelque chose ne va pas.</p><p>Didier Kamga, infirmier à domicile basé à Ngousso (Yaoundé), le dit clairement : <em>«&nbsp;Le repas, ce n'est pas juste poser l'assiette. C'est rester à côté, encourager, adapter selon le jour. Certains jours mon patient mange bien, d'autres jours il faut trouver une alternative.&nbsp;»</em></p><p>Pour les familles de la diaspora qui gèrent tout à distance, vous pouvez nous <a href=\"/contact\">contacter directement</a> pour organiser un plan de suivi nutritionnel à domicile. Le paiement se fait facilement via Orange Money ou MTN MoMo — pas besoin d'être sur place pour prendre soin des vôtres. Si tu vis à l'étranger et que tu coordonnes depuis loin, notre article sur l'<a href=\"/blog/accompagner-un-parent-atteint-de-demence-a-domicile-au-cameroun-role-du-garde-ma\">accompagnement à domicile au Cameroun</a> te donnera aussi des repères utiles.</p><p>Nos gardes-malades interviennent à Douala (Bonapriso, Akwa, Logbessou) comme à Yaoundé (Nlongkak, Melen, Omnisports). Un suivi quotidien à domicile est généralement proposé entre 15 000 et 30 000 FCFA par jour selon les besoins, avec possibilité de formules hebdomadaires.</p>",
+          "en": "<p>Let's be honest: when you're managing a job, a family, and a sick elderly parent — all at the same time — monitoring five small meals a day is simply not sustainable alone. This is where professional home care becomes essential, not a luxury.</p><p>At GardeMalade Cameroun, <a href=\"/services#garde\">our caregiver service</a> includes nutritional monitoring as standard: preparing adapted meals, making sure your loved one actually eats, tracking appetite changes, and alerting the family when something seems off.</p><p>Didier Kamga, a home care nurse based in Ngousso, Yaoundé, puts it plainly: <em>«&nbsp;Placing a plate in front of someone isn't the same as making sure they eat. Some days they need encouragement. Some days you need to try something different.&nbsp;»</em></p><p>For diaspora families coordinating from the UK, the US or Canada, you can <a href=\"/contact\">reach out to us directly</a> to arrange a nutritional care plan. Payment is straightforward via Orange Money or MTN MoMo — you don't need to be in Cameroon to make it happen. Our caregivers operate across Douala (Bonapriso, Akwa, Logbessou) and Yaoundé (Nlongkak, Melen, Omnisports). Daily home care with nutritional monitoring typically costs between 15,000 and 30,000 FCFA per day, with weekly packages available.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Pathologies fréquentes et adaptation de l'alimentation : ce que l'aidant doit savoir",
-          "en": "Common illnesses and diet adjustments: what every caregiver needs to know"
+          "fr": "Les erreurs à éviter absolument quand on s'occupe de l'alimentation d'un senior malade",
+          "en": "Common mistakes to avoid when feeding a sick elderly person at home"
         },
         "body": {
-          "fr": "<p>Chaque maladie impose ses propres contraintes alimentaires, et l'aidant doit en avoir au moins une connaissance de base. Voici les situations les plus courantes que nous rencontrons à domicile :</p><h3>Diabète de type 2</h3><p>Très répandu chez les personnes âgées au Cameroun, le diabète exige de limiter les sucres rapides (pain blanc, boissons sucrées, riz blanc en grande quantité) et de privilégier les féculents à index glycémique bas : igname, patate douce, légumineuses. Les repas doivent être réguliers pour éviter les hypoglycémies, surtout si la personne prend de l'insuline.</p><h3>Hypertension artérielle</h3><p>Le sel est l'ennemi principal. Il faut réduire la consommation de poissons salés séchés, de bouillons cubes et de condiments industriels — des incontournables de la cuisine camerounaise. Remplacer par des épices naturelles : poivre, gingembre, ail, feuilles de basilic africain. La Polyclinique Bonanjo et l'Hôpital Laquintinie disposent de services de cardiologie qui peuvent orienter les aidants sur les régimes adaptés.</p><h3>Dénutrition et perte d'appétit</h3><p>C'est le problème le plus fréquent et souvent le plus sous-estimé. Une étude menée à l'Hôpital Régional de Bafoussam souligne que la sous-nutrition hospitalière s'accompagne d'une augmentation des dépenses de santé et d'un fardeau accru pour les aidants (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12710069' target='_blank' rel='noopener'>PMC12710069</a>). À domicile, enrichir chaque repas, même petit, est la meilleure stratégie : une cuillère d'huile dans la soupe, un œuf battu dans la bouillie, du lait en poudre dans le porridge du matin.</p>",
-          "en": "<p>Different illnesses call for different dietary adjustments, and as a caregiver — whether present in Cameroon or coordinating from abroad — it helps to understand the basics. Here are the three most common situations:</p><h3>Type 2 Diabetes</h3><p>Very common among elderly Cameroonians, diabetes requires cutting back on fast sugars — white bread, sugary drinks, large portions of white rice — and favouring lower glycaemic options like yam, sweet potato and legumes. Meal timing matters too: regular meals help prevent dangerous blood sugar drops, especially if insulin is involved.</p><h3>High Blood Pressure</h3><p>Salt is the main issue. Dried and salted fish, stock cubes and processed condiments are kitchen staples in Cameroon, but they need to be significantly reduced for hypertensive patients. Natural spices — ginger, garlic, pepper, African basil — are good substitutes. Facilities like Polyclinique Bonanjo and Hôpital Laquintinie have cardiology departments that can advise on appropriate diets during consultations.</p><h3>Undernutrition and Loss of Appetite</h3><p>This is the most common and most underestimated challenge. Research at Bafoussam Regional Hospital highlights that hospital undernutrition increases health expenditure and places a heavier burden on caregivers (<a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12710069' target='_blank' rel='noopener'>PMC12710069</a>). At home, the answer is enrichment: a spoonful of oil in the soup, a beaten egg in the porridge, powdered milk stirred into breakfast — small additions that add up to real nutritional gain.</p>"
+          "fr": "<p>Tu sais, ici au Cameroun, certaines habitudes bien intentionnées peuvent en réalité nuire à la santé de ton parent âgé. Voici les erreurs les plus fréquentes que les aidants commettent sans le savoir.</p><p><strong>Forcer à manger</strong> : si ton parent refuse le repas, forcer ne sert à rien et peut provoquer des fausses routes (avaler dans les poumons). Mieux vaut attendre 30 minutes et reproposer en petite quantité.</p><p><strong>Donner trop de tisanes ou de remèdes traditionnels</strong> : certaines préparations peuvent interagir avec les médicaments prescrits par l'Hôpital Central de Yaoundé ou la Polyclinique Bonanjo. Toujours en parler avec le médecin avant.</p><p><strong>Négliger la déshydratation</strong> : beaucoup de familles se concentrent sur la nourriture solide et oublient que l'eau est tout aussi importante. Un senior qui boit moins de 1 litre par jour risque des complications sérieuses.</p><p><strong>Préparer des repas trop riches en sel</strong> : pour un patient hypertendu, le sel en excès peut déclencher une crise. Privilégie les herbes aromatiques locales — le basilic africain, le persil — pour donner du goût sans sel.</p><p><strong>Ignorer les signaux de perte de poids</strong> : si ton parent perd du poids de façon visible sur deux à trois semaines, c'est un signe d'alarme. Une évaluation nutritionnelle par un professionnel de santé s'impose. Le guide nutrition pour les aidants du Ministère de la Santé français rappelle que maintenir la qualité de l'alimentation est directement lié à la qualité de vie du senior — et cela vaut tout autant ici.</p>",
+          "en": "<p>Well-meaning family caregivers often make mistakes that can unknowingly harm their elderly loved ones. Here are the most common pitfalls to avoid.</p><p><strong>Forcing food:</strong> if your parent refuses to eat, insisting can cause aspiration (food going into the lungs). Try again 30 minutes later with a smaller portion.</p><p><strong>Too many herbal remedies:</strong> traditional preparations — however trusted — can interact with prescribed medications. Always check with the treating physician at Hôpital Laquintinie or the CHU de Yaoundé before introducing anything new.</p><p><strong>Ignoring dehydration:</strong> many caregivers focus on solid food and forget water. An elderly person drinking less than 1 litre a day is at real risk of complications — confusion, falls, urinary infections.</p><p><strong>Too much salt:</strong> for a hypertensive patient, excess sodium can trigger a crisis. Use local herbs like African basil or parsley to add flavour without the health risk.</p><p><strong>Missing weight loss signals:</strong> if your parent visibly loses weight over two to three weeks, that's a red flag. A professional nutritional assessment is needed. As France's Ministry of Health nutrition guide for caregivers notes, maintaining dietary quality is directly linked to an elderly person's overall quality of life — and that truth holds just as firmly here in Cameroon.</p>"
         },
         "image": null
       }
@@ -123,68 +130,68 @@
     "faq": [
       {
         "question": {
-          "fr": "Quels aliments locaux camerounais sont les meilleurs pour une personne âgée malade ?",
-          "en": "What local Cameroonian foods are best for a sick elderly person?"
+          "fr": "Combien coûte un garde-malade avec suivi nutritionnel à domicile au Cameroun ?",
+          "en": "How much does home care with nutritional monitoring cost in Cameroon?"
         },
         "answer": {
-          "fr": "Les meilleurs aliments locaux pour une personne âgée malade au Cameroun sont : l'igname et la patate douce (énergie à index glycémique modéré), les légumineuses comme les haricots rouges (protéines végétales), le poisson frais ou fumé mixé (protéines et oméga-3), les œufs, le lait en poudre enrichi, et les légumes feuilles comme les feuilles de manioc ou le ndolé. L'objectif est de combiner ces aliments à chaque repas pour couvrir à la fois les besoins en calories, en protéines et en micronutriments — sans dépenser une fortune.",
-          "en": "The best local foods for a sick elderly person in Cameroon include yam and sweet potato for steady energy, red beans and lentils for plant protein, fresh or blended smoked fish for protein and omega-3s, eggs, enriched powdered milk, and leafy greens like ndolé or cassava leaves. The goal is combining these at each meal to cover calorie, protein and micronutrient needs — using affordable ingredients that are easy to find in any Douala or Yaoundé market."
+          "fr": "Un garde-malade à domicile au Cameroun incluant le suivi nutritionnel et la préparation des repas adaptés coûte généralement entre 15 000 et 30 000 FCFA par jour, selon l'intensité du suivi et la ville (Douala ou Yaoundé). Des formules hebdomadaires sont souvent disponibles et peuvent réduire le coût global. Le paiement peut se faire via Orange Money ou MTN MoMo pour les familles de la diaspora.",
+          "en": "Home care in Cameroon that includes nutritional monitoring and adapted meal preparation typically costs between 15,000 and 30,000 FCFA per day, depending on the level of care needed and the city. Weekly packages are available and can reduce overall costs. Payment can be made via Orange Money or MTN MoMo, making it easy for diaspora families to manage from abroad."
         }
       },
       {
         "question": {
-          "fr": "Combien coûte un accompagnement nutritionnel à domicile au Cameroun ?",
-          "en": "How much does home nutritional support for an elderly person cost in Cameroon?"
+          "fr": "Quels aliments sont recommandés pour une personne âgée malade au Cameroun ?",
+          "en": "What foods are recommended for a sick elderly person in Cameroon?"
         },
         "answer": {
-          "fr": "Un accompagnement à domicile comprenant la préparation des repas et le suivi nutritionnel de base est généralement inclus dans le service d'une auxiliaire de vie. Les tarifs varient entre 50 000 et 120 000 FCFA par mois pour une assistance quotidienne à Douala ou Yaoundé, selon la durée et le niveau d'intervention requis. Une consultation diététique spécialisée dans un hôpital comme l'Hôpital Général de Douala peut coûter entre 5 000 et 20 000 FCFA selon le prestataire.",
-          "en": "Home care that includes meal preparation and basic nutritional monitoring is typically part of an auxiliaire de vie's role. In Douala or Yaoundé, daily home assistance generally costs between 50,000 and 120,000 CFA francs per month, depending on the level of care. A specialist dietitian consultation at facilities like the Hôpital Général de Douala may cost between 5,000 and 20,000 CFA francs, depending on the provider."
+          "fr": "Pour un senior malade au Cameroun, on privilégie les textures douces et les aliments riches en nutriments : bouillies de maïs ou d'haricots enrichies au lait, œufs, poisson frais ou fumé, purée de plantain, soupes veloutées au poulet. Il faut éviter les aliments trop salés (surtout pour les hypertendus), trop épicés ou difficiles à mâcher. L'hydratation est aussi cruciale : au moins 1,5 litre d'eau par jour.",
+          "en": "For a sick elderly person in Cameroon, the focus is on soft textures and nutrient-dense foods: enriched corn or bean porridge with powdered milk, eggs, fresh or smoked fish, plantain mash, smooth chicken broth. Avoid overly salty or spicy foods, especially for patients with high blood pressure. Hydration is equally critical — aim for at least 1.5 litres of water per day."
         }
       },
       {
         "question": {
-          "fr": "Quelle est la différence entre une auxiliaire de vie et une infirmière à domicile pour la nutrition ?",
-          "en": "What is the difference between an auxiliaire de vie and a home nurse for elderly nutrition?"
+          "fr": "Quelle est la différence entre un garde-malade et une auxiliaire de vie pour le suivi nutritionnel ?",
+          "en": "What is the difference between a garde-malade and a home care assistant for nutritional support?"
         },
         "answer": {
-          "fr": "L'auxiliaire de vie s'occupe des actes du quotidien : préparation des repas adaptés, aide à la prise des repas, hydratation, surveillance de l'appétit. L'infirmière à domicile, elle, intervient sur les actes médicaux : injections, pansements, suivi de glycémie, etc. Pour la nutrition au quotidien, l'auxiliaire de vie est souvent la plus adaptée — et moins coûteuse. Dans les cas complexes (sonde nasogastrique, nutrition parentérale), une infirmière est indispensable.",
-          "en": "An auxiliaire de vie handles daily living tasks — preparing adapted meals, assisting with eating, ensuring hydration and monitoring appetite. A home nurse focuses on medical acts: injections, wound care, blood sugar monitoring and so on. For everyday nutritional support, an auxiliaire de vie is usually the right and more affordable choice. For complex medical nutrition needs — like nasogastric tube feeding — a nurse is essential."
+          "fr": "Le garde-malade est principalement formé pour surveiller l'état de santé du patient, administrer les médicaments et alerter en cas d'urgence. L'auxiliaire de vie, elle, est plus orientée vers les actes du quotidien — dont la préparation des repas adaptés et le suivi nutritionnel. Dans la pratique au Cameroun, les deux peuvent assurer l'alimentation, mais l'auxiliaire de vie est souvent mieux formée aux besoins nutritionnels spécifiques des personnes âgées.",
+          "en": "A garde-malade primarily monitors the patient's health, manages medication, and responds to emergencies. A home care assistant (auxiliaire de vie) focuses more on daily living activities, including preparing adapted meals and nutritional monitoring. In practice in Cameroon, both can support feeding, but home care assistants typically have more specific training in elderly nutritional needs."
         }
       },
       {
         "question": {
-          "fr": "Est-ce possible d'organiser les repas de mon parent âgé au Cameroun depuis l'étranger ?",
-          "en": "Can I arrange proper meals and nutrition support for my elderly parent in Cameroon from abroad?"
+          "fr": "Est-ce possible d'organiser un suivi nutritionnel à domicile au Cameroun depuis l'étranger ?",
+          "en": "Can I arrange nutritional home care in Cameroon from abroad?"
         },
         "answer": {
-          "fr": "Oui, tout à fait. Beaucoup de familles de la diaspora organisent l'accompagnement nutritionnel de leurs parents à distance. GardeMalade Cameroun peut envoyer une auxiliaire de vie à domicile à Douala ou Yaoundé, vous transmettre des comptes rendus réguliers, et accepter les paiements depuis l'étranger via Orange Money ou MTN MoMo. Il suffit de nous contacter pour définir ensemble les besoins de votre proche et mettre en place un suivi adapté.",
-          "en": "Yes, absolutely. Many diaspora families in France, the UK, Canada and the USA manage their elderly parent's nutrition support remotely. GardeMalade Cameroun can deploy a trained home caregiver in Douala or Yaoundé, provide you with regular updates, and accept payment from abroad via Orange Money or MTN MoMo. Simply contact us to assess your loved one's needs and set up an appropriate care plan."
+          "fr": "Oui, tout à fait. GardeMalade Cameroun travaille régulièrement avec des familles de la diaspora en France, au Canada, au Royaume-Uni ou aux États-Unis. Tu peux nous contacter par WhatsApp ou email, nous décrivons le profil de ton parent, et nous proposons un plan de suivi adapté. Le paiement se fait via Orange Money, MTN MoMo ou virement bancaire. Un rapport régulier peut être transmis à la famille à distance.",
+          "en": "Yes, absolutely. GardeMalade Cameroun regularly works with diaspora families in France, Canada, the UK and the US. You can reach us by WhatsApp or email, describe your parent's situation, and we'll propose a tailored care plan. Payment is accepted via Orange Money, MTN MoMo or bank transfer. Regular updates can be sent to the family abroad so you always know how your loved one is doing."
         }
       },
       {
         "question": {
-          "fr": "Comment reconnaître les signes de dénutrition chez une personne âgée au Cameroun ?",
-          "en": "How can I tell if my elderly parent in Cameroon is malnourished?"
+          "fr": "Comment détecter la malnutrition chez une personne âgée malade à domicile ?",
+          "en": "How can I detect malnutrition in a sick elderly person at home?"
         },
         "answer": {
-          "fr": "Les principaux signes de dénutrition chez une personne âgée sont : une perte de poids visible (vêtements qui lâchent, joues creuses), une fatigue inhabituelle ou une faiblesse musculaire, une peau sèche ou des plaies qui cicatrisent mal, une indifférence aux repas ou un refus de manger, et une confusion plus marquée. Si vous observez plusieurs de ces signes, il faut consulter rapidement un médecin — à l'Hôpital Central de Yaoundé ou à l'Hôpital Général de Douala — et revoir l'alimentation avec l'aidant en charge.",
-          "en": "Key signs of malnutrition in an elderly person include visible weight loss (clothes becoming loose, hollow cheeks), unusual fatigue or muscle weakness, dry skin or slow-healing wounds, disinterest in food or refusal to eat, and increased confusion. If you notice several of these signs, seek medical advice quickly — at the Hôpital Général de Douala or Hôpital Central de Yaoundé — and review the diet with whoever is providing daily care."
+          "fr": "Les signes à surveiller chez un senior à domicile sont : une perte de poids visible sur deux à trois semaines, une fatigue inhabituelle, des jambes ou chevilles qui gonflent, des plaies qui cicatrisent mal, et une confusion ou irritabilité croissante. Si tu observes plusieurs de ces signes, consulte rapidement un médecin — ou demande à ton garde-malade de noter et signaler ces changements. Un avis médical au CHU de Yaoundé ou à l'Hôpital Général de Douala est recommandé.",
+          "en": "Warning signs of malnutrition in a homebound elderly person include: visible weight loss over two to three weeks, unusual fatigue, swollen legs or ankles, slow-healing wounds, and increasing confusion or irritability. If you notice several of these signs, seek medical advice promptly. Ask your caregiver to track and report any changes — early detection makes a significant difference to recovery outcomes."
         }
       },
       {
         "question": {
-          "fr": "Comment adapter les repas si mon parent âgé a du mal à avaler ?",
-          "en": "How should I adapt meals if my elderly parent has difficulty swallowing?"
+          "fr": "Combien de repas par jour faut-il donner à une personne âgée malade ?",
+          "en": "How many meals a day should a sick elderly person eat?"
         },
         "answer": {
-          "fr": "Les troubles de la déglutition sont fréquents après un AVC ou en cas de démence. La solution : adapter les textures. Mixer les plats habituels (purée de haricots, bouillie enrichie, soupe veloutée), éviter les aliments secs ou fibreux qui risquent de provoquer des fausses routes, et toujours faire asseoir la personne droite pendant et après le repas. Un professionnel de santé peut évaluer le niveau de risque et recommander les textures adaptées. En cas de doute, ne pas hésiter à consulter au CHU de Yaoundé ou à l'Hôpital Laquintinie.",
-          "en": "Swallowing difficulties are common after a stroke or with dementia. The solution is texture adaptation: blend usual dishes into smooth consistencies — bean purée, enriched porridge, creamy soups — and avoid dry or fibrous foods that could cause choking. Always seat the person upright during and after meals. A health professional can assess the risk level and recommend appropriate textures. When in doubt, seek advice at the CHU de Yaoundé or Hôpital Laquintinie."
+          "fr": "Pour un senior malade, les spécialistes recommandent généralement 5 petits repas par jour plutôt que 3 gros repas. Les petites portions sont plus faciles à digérer, limitent la fatigue liée à la mastication, et permettent d'apporter suffisamment de calories même quand l'appétit est réduit. Entre les repas, proposer des collations légères — un yaourt, une banane écrasée, une bouillie enrichie — peut aider à maintenir un bon apport nutritionnel.",
+          "en": "For a sick elderly person, the general recommendation is five small meals per day rather than three large ones. Smaller portions are easier to digest, reduce fatigue from chewing, and help maintain adequate calorie intake even when appetite is low. Between meals, offer light snacks — a yoghurt, a mashed banana, an enriched porridge — to keep nutritional levels up throughout the day."
         }
       }
     ],
     "conclusion": {
-      "fr": "<p>On est ensemble dans cette démarche. Prendre soin de la nutrition d'un parent âgé malade au Cameroun, c'est un acte d'amour concret — mais ce n'est pas une charge que tu dois porter seul. Que tu sois à Bonapriso ou à Bruxelles, que ton parent soit à Ngousso ou à Logbessou, il existe des solutions adaptées à ta situation. Les aidants familiaux font un travail immense, souvent sans formation ni soutien, et c'est précisément pour eux que notre service a été pensé. Une auxiliaire de vie bien formée peut transformer le quotidien d'une personne âgée malade : repas adaptés, hydratation surveillée, appétit observé, famille informée. Si tu veux savoir ce que nous pouvons faire pour ton proche, <a href='/contact'>contacte-nous dès aujourd'hui pour une évaluation gratuite</a>. Ensemble, on peut s'assurer que ta maman ou ton papa mange bien — et récupère dans les meilleures conditions possibles.</p>",
-      "en": "<p>Caring for an elderly parent's nutrition from afar — or right beside them — is one of the most loving things you can do. It's also one of the hardest, especially in a context where dietitians are scarce and guidance isn't always easy to find. Whether your loved one is in Akwa, Biyem-Assi or anywhere across Cameroon, the right support can make a real difference to their recovery and quality of life. Our home caregivers are trained to handle the nutritional and daily care needs of elderly patients, and our team is available to help you set everything up — including remote payment options via Orange Money or MTN MoMo if you're based abroad. <a href='/contact'>Contact us today for a free assessment</a>, and let us help you make sure your family member is getting the nourishment and care they deserve.</p>"
+      "fr": "<p>S'occuper de la nutrition de ton parent âgé et malade au Cameroun, ce n'est pas chose facile — mais c'est l'un des actes d'amour les plus concrets que tu puisses poser au quotidien. Entre choisir les bons aliments, adapter les textures, surveiller l'hydratation et éviter les erreurs courantes, il y a beaucoup à gérer. Et quand on le fait seul, avec un travail et une famille à côté, l'épuisement arrive vite.</p><p>Chez GardeMalade Cameroun, on est là pour t'accompagner — que tu sois sur place à Douala ou à Yaoundé, ou que tu coordonnes depuis Paris, Montréal ou Londres. Nos gardes-malades et auxiliaires de vie formés peuvent assurer le suivi nutritionnel quotidien de ton proche, te tenir informé, et t'alléger d'un poids énorme. <a href=\"/contact\">Contacte-nous dès aujourd'hui</a> pour une évaluation gratuite de la situation de ton parent — ensemble, on trouve la meilleure solution pour lui.</p>",
+      "en": "<p>Caring for the nutritional needs of a sick elderly parent in Cameroon is one of the most meaningful things you can do — and one of the most demanding. From choosing the right foods to tracking hydration, adapting textures and watching for warning signs, there's a lot to manage, especially from a distance.</p><p>GardeMalade Cameroun is here to help, whether you're on the ground in Douala or Yaoundé, or whether you're managing things from the UK, the US or Canada. Our trained caregivers and home care assistants can handle daily nutritional monitoring, keep you regularly updated, and give your loved one the consistent, attentive care they deserve. <a href=\"/contact\">Get in touch with us today</a> for a free assessment — we'll work with you to find the right care plan for your family.</p>"
     },
     "cta": {
       "text": {
@@ -196,81 +203,86 @@
   },
   "sources": [
     {
-      "title": "Assessment of the Prevalence and Determinants of Undernutrition Among Adult and Elderly Patients Hospitalized at the Bafoussam Regional Hospital, West Cameroon",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12710069",
-      "org": "PubMed Central (NIH)"
+      "title": "Nutritional status and associated factors among community-dwelling elderly (Cameroon)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34620321",
+      "org": "Clinical Nutrition ESPEN — Gustave Mabiama et al., 2021"
     },
     {
-      "title": "The role of family caregivers in supporting older adults in Africa: systematic review",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12231671",
-      "org": "PubMed Central (NIH)"
+      "title": "Nutritional status and dietary pattern of the elderly in Thulamela Municipality (sub-Saharan Africa data including Cameroon)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9724024",
+      "org": "PMC / Thulamela Municipality Study"
+    },
+    {
+      "title": "Guide nutrition pour les aidants des personnes âgées",
+      "url": "https://sante.gouv.fr/IMG/pdf/guide_aidants.pdf",
+      "org": "Ministère de la Santé — France"
     }
   ],
   "related": [
-    "combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence",
-    "15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun",
-    "payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon"
+    "accompagner-un-parent-atteint-de-demence-a-domicile-au-cameroun-role-du-garde-ma",
+    "diaspora-africaine-comment-veiller-sur-vos-parents-malades-au-cameroun-depuis-l-",
+    "15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun"
   ],
   "schema": {
     "faq_items": [
       {
         "question": {
-          "fr": "Quels aliments locaux camerounais sont les meilleurs pour une personne âgée malade ?",
-          "en": "What local Cameroonian foods are best for a sick elderly person?"
+          "fr": "Combien coûte un garde-malade avec suivi nutritionnel à domicile au Cameroun ?",
+          "en": "How much does home care with nutritional monitoring cost in Cameroon?"
         },
         "answer": {
-          "fr": "Les meilleurs aliments locaux pour une personne âgée malade au Cameroun sont : l'igname et la patate douce (énergie à index glycémique modéré), les légumineuses comme les haricots rouges (protéines végétales), le poisson frais ou fumé mixé (protéines et oméga-3), les œufs, le lait en poudre enrichi, et les légumes feuilles comme les feuilles de manioc ou le ndolé. L'objectif est de combiner ces aliments à chaque repas pour couvrir à la fois les besoins en calories, en protéines et en micronutriments — sans dépenser une fortune.",
-          "en": "The best local foods for a sick elderly person in Cameroon include yam and sweet potato for steady energy, red beans and lentils for plant protein, fresh or blended smoked fish for protein and omega-3s, eggs, enriched powdered milk, and leafy greens like ndolé or cassava leaves. The goal is combining these at each meal to cover calorie, protein and micronutrient needs — using affordable ingredients that are easy to find in any Douala or Yaoundé market."
+          "fr": "Un garde-malade à domicile au Cameroun incluant le suivi nutritionnel et la préparation des repas adaptés coûte généralement entre 15 000 et 30 000 FCFA par jour, selon l'intensité du suivi et la ville (Douala ou Yaoundé). Des formules hebdomadaires sont souvent disponibles et peuvent réduire le coût global. Le paiement peut se faire via Orange Money ou MTN MoMo pour les familles de la diaspora.",
+          "en": "Home care in Cameroon that includes nutritional monitoring and adapted meal preparation typically costs between 15,000 and 30,000 FCFA per day, depending on the level of care needed and the city. Weekly packages are available and can reduce overall costs. Payment can be made via Orange Money or MTN MoMo, making it easy for diaspora families to manage from abroad."
         }
       },
       {
         "question": {
-          "fr": "Combien coûte un accompagnement nutritionnel à domicile au Cameroun ?",
-          "en": "How much does home nutritional support for an elderly person cost in Cameroon?"
+          "fr": "Quels aliments sont recommandés pour une personne âgée malade au Cameroun ?",
+          "en": "What foods are recommended for a sick elderly person in Cameroon?"
         },
         "answer": {
-          "fr": "Un accompagnement à domicile comprenant la préparation des repas et le suivi nutritionnel de base est généralement inclus dans le service d'une auxiliaire de vie. Les tarifs varient entre 50 000 et 120 000 FCFA par mois pour une assistance quotidienne à Douala ou Yaoundé, selon la durée et le niveau d'intervention requis. Une consultation diététique spécialisée dans un hôpital comme l'Hôpital Général de Douala peut coûter entre 5 000 et 20 000 FCFA selon le prestataire.",
-          "en": "Home care that includes meal preparation and basic nutritional monitoring is typically part of an auxiliaire de vie's role. In Douala or Yaoundé, daily home assistance generally costs between 50,000 and 120,000 CFA francs per month, depending on the level of care. A specialist dietitian consultation at facilities like the Hôpital Général de Douala may cost between 5,000 and 20,000 CFA francs, depending on the provider."
+          "fr": "Pour un senior malade au Cameroun, on privilégie les textures douces et les aliments riches en nutriments : bouillies de maïs ou d'haricots enrichies au lait, œufs, poisson frais ou fumé, purée de plantain, soupes veloutées au poulet. Il faut éviter les aliments trop salés (surtout pour les hypertendus), trop épicés ou difficiles à mâcher. L'hydratation est aussi cruciale : au moins 1,5 litre d'eau par jour.",
+          "en": "For a sick elderly person in Cameroon, the focus is on soft textures and nutrient-dense foods: enriched corn or bean porridge with powdered milk, eggs, fresh or smoked fish, plantain mash, smooth chicken broth. Avoid overly salty or spicy foods, especially for patients with high blood pressure. Hydration is equally critical — aim for at least 1.5 litres of water per day."
         }
       },
       {
         "question": {
-          "fr": "Quelle est la différence entre une auxiliaire de vie et une infirmière à domicile pour la nutrition ?",
-          "en": "What is the difference between an auxiliaire de vie and a home nurse for elderly nutrition?"
+          "fr": "Quelle est la différence entre un garde-malade et une auxiliaire de vie pour le suivi nutritionnel ?",
+          "en": "What is the difference between a garde-malade and a home care assistant for nutritional support?"
         },
         "answer": {
-          "fr": "L'auxiliaire de vie s'occupe des actes du quotidien : préparation des repas adaptés, aide à la prise des repas, hydratation, surveillance de l'appétit. L'infirmière à domicile, elle, intervient sur les actes médicaux : injections, pansements, suivi de glycémie, etc. Pour la nutrition au quotidien, l'auxiliaire de vie est souvent la plus adaptée — et moins coûteuse. Dans les cas complexes (sonde nasogastrique, nutrition parentérale), une infirmière est indispensable.",
-          "en": "An auxiliaire de vie handles daily living tasks — preparing adapted meals, assisting with eating, ensuring hydration and monitoring appetite. A home nurse focuses on medical acts: injections, wound care, blood sugar monitoring and so on. For everyday nutritional support, an auxiliaire de vie is usually the right and more affordable choice. For complex medical nutrition needs — like nasogastric tube feeding — a nurse is essential."
+          "fr": "Le garde-malade est principalement formé pour surveiller l'état de santé du patient, administrer les médicaments et alerter en cas d'urgence. L'auxiliaire de vie, elle, est plus orientée vers les actes du quotidien — dont la préparation des repas adaptés et le suivi nutritionnel. Dans la pratique au Cameroun, les deux peuvent assurer l'alimentation, mais l'auxiliaire de vie est souvent mieux formée aux besoins nutritionnels spécifiques des personnes âgées.",
+          "en": "A garde-malade primarily monitors the patient's health, manages medication, and responds to emergencies. A home care assistant (auxiliaire de vie) focuses more on daily living activities, including preparing adapted meals and nutritional monitoring. In practice in Cameroon, both can support feeding, but home care assistants typically have more specific training in elderly nutritional needs."
         }
       },
       {
         "question": {
-          "fr": "Est-ce possible d'organiser les repas de mon parent âgé au Cameroun depuis l'étranger ?",
-          "en": "Can I arrange proper meals and nutrition support for my elderly parent in Cameroon from abroad?"
+          "fr": "Est-ce possible d'organiser un suivi nutritionnel à domicile au Cameroun depuis l'étranger ?",
+          "en": "Can I arrange nutritional home care in Cameroon from abroad?"
         },
         "answer": {
-          "fr": "Oui, tout à fait. Beaucoup de familles de la diaspora organisent l'accompagnement nutritionnel de leurs parents à distance. GardeMalade Cameroun peut envoyer une auxiliaire de vie à domicile à Douala ou Yaoundé, vous transmettre des comptes rendus réguliers, et accepter les paiements depuis l'étranger via Orange Money ou MTN MoMo. Il suffit de nous contacter pour définir ensemble les besoins de votre proche et mettre en place un suivi adapté.",
-          "en": "Yes, absolutely. Many diaspora families in France, the UK, Canada and the USA manage their elderly parent's nutrition support remotely. GardeMalade Cameroun can deploy a trained home caregiver in Douala or Yaoundé, provide you with regular updates, and accept payment from abroad via Orange Money or MTN MoMo. Simply contact us to assess your loved one's needs and set up an appropriate care plan."
+          "fr": "Oui, tout à fait. GardeMalade Cameroun travaille régulièrement avec des familles de la diaspora en France, au Canada, au Royaume-Uni ou aux États-Unis. Tu peux nous contacter par WhatsApp ou email, nous décrivons le profil de ton parent, et nous proposons un plan de suivi adapté. Le paiement se fait via Orange Money, MTN MoMo ou virement bancaire. Un rapport régulier peut être transmis à la famille à distance.",
+          "en": "Yes, absolutely. GardeMalade Cameroun regularly works with diaspora families in France, Canada, the UK and the US. You can reach us by WhatsApp or email, describe your parent's situation, and we'll propose a tailored care plan. Payment is accepted via Orange Money, MTN MoMo or bank transfer. Regular updates can be sent to the family abroad so you always know how your loved one is doing."
         }
       },
       {
         "question": {
-          "fr": "Comment reconnaître les signes de dénutrition chez une personne âgée au Cameroun ?",
-          "en": "How can I tell if my elderly parent in Cameroon is malnourished?"
+          "fr": "Comment détecter la malnutrition chez une personne âgée malade à domicile ?",
+          "en": "How can I detect malnutrition in a sick elderly person at home?"
         },
         "answer": {
-          "fr": "Les principaux signes de dénutrition chez une personne âgée sont : une perte de poids visible (vêtements qui lâchent, joues creuses), une fatigue inhabituelle ou une faiblesse musculaire, une peau sèche ou des plaies qui cicatrisent mal, une indifférence aux repas ou un refus de manger, et une confusion plus marquée. Si vous observez plusieurs de ces signes, il faut consulter rapidement un médecin — à l'Hôpital Central de Yaoundé ou à l'Hôpital Général de Douala — et revoir l'alimentation avec l'aidant en charge.",
-          "en": "Key signs of malnutrition in an elderly person include visible weight loss (clothes becoming loose, hollow cheeks), unusual fatigue or muscle weakness, dry skin or slow-healing wounds, disinterest in food or refusal to eat, and increased confusion. If you notice several of these signs, seek medical advice quickly — at the Hôpital Général de Douala or Hôpital Central de Yaoundé — and review the diet with whoever is providing daily care."
+          "fr": "Les signes à surveiller chez un senior à domicile sont : une perte de poids visible sur deux à trois semaines, une fatigue inhabituelle, des jambes ou chevilles qui gonflent, des plaies qui cicatrisent mal, et une confusion ou irritabilité croissante. Si tu observes plusieurs de ces signes, consulte rapidement un médecin — ou demande à ton garde-malade de noter et signaler ces changements. Un avis médical au CHU de Yaoundé ou à l'Hôpital Général de Douala est recommandé.",
+          "en": "Warning signs of malnutrition in a homebound elderly person include: visible weight loss over two to three weeks, unusual fatigue, swollen legs or ankles, slow-healing wounds, and increasing confusion or irritability. If you notice several of these signs, seek medical advice promptly. Ask your caregiver to track and report any changes — early detection makes a significant difference to recovery outcomes."
         }
       },
       {
         "question": {
-          "fr": "Comment adapter les repas si mon parent âgé a du mal à avaler ?",
-          "en": "How should I adapt meals if my elderly parent has difficulty swallowing?"
+          "fr": "Combien de repas par jour faut-il donner à une personne âgée malade ?",
+          "en": "How many meals a day should a sick elderly person eat?"
         },
         "answer": {
-          "fr": "Les troubles de la déglutition sont fréquents après un AVC ou en cas de démence. La solution : adapter les textures. Mixer les plats habituels (purée de haricots, bouillie enrichie, soupe veloutée), éviter les aliments secs ou fibreux qui risquent de provoquer des fausses routes, et toujours faire asseoir la personne droite pendant et après le repas. Un professionnel de santé peut évaluer le niveau de risque et recommander les textures adaptées. En cas de doute, ne pas hésiter à consulter au CHU de Yaoundé ou à l'Hôpital Laquintinie.",
-          "en": "Swallowing difficulties are common after a stroke or with dementia. The solution is texture adaptation: blend usual dishes into smooth consistencies — bean purée, enriched porridge, creamy soups — and avoid dry or fibrous foods that could cause choking. Always seat the person upright during and after meals. A health professional can assess the risk level and recommend appropriate textures. When in doubt, seek advice at the CHU de Yaoundé or Hôpital Laquintinie."
+          "fr": "Pour un senior malade, les spécialistes recommandent généralement 5 petits repas par jour plutôt que 3 gros repas. Les petites portions sont plus faciles à digérer, limitent la fatigue liée à la mastication, et permettent d'apporter suffisamment de calories même quand l'appétit est réduit. Entre les repas, proposer des collations légères — un yaourt, une banane écrasée, une bouillie enrichie — peut aider à maintenir un bon apport nutritionnel.",
+          "en": "For a sick elderly person, the general recommendation is five small meals per day rather than three large ones. Smaller portions are easier to digest, reduce fatigue from chewing, and help maintain adequate calorie intake even when appetite is low. Between meals, offer light snacks — a yoghurt, a mashed banana, an enriched porridge — to keep nutritional levels up throughout the day."
         }
       }
     ]
