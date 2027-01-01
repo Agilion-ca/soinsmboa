@@ -1,14 +1,14 @@
 {
   "meta": {
     "slug": "systeme-de-sante-au-cameroun-hopitaux-cliniques-privees-et-soins-a-domicile-ce-q",
-    "date": "2026-09-27",
+    "date": "2027-01-01",
     "title": {
       "fr": "Système santé Cameroun guide : hôpitaux, cliniques et domicile",
       "en": "Healthcare system Cameroon guide: hospitals, clinics & home care"
     },
     "description": {
-      "fr": "Système santé Cameroun guide complet : hôpitaux publics, cliniques privées et soins à domicile. Tarifs, démarches et conseils pratiques. Découvrez tout ici.",
-      "en": "Healthcare system Cameroon guide: public hospitals, private clinics and home care explained. Costs, tips and practical steps for families and the diaspora."
+      "fr": "Système santé Cameroun guide complet : niveaux de soins, hôpitaux publics, cliniques privées et soins à domicile. Tout ce qu'il faut savoir.",
+      "en": "Healthcare system Cameroon guide: public hospitals, private clinics and home care explained. Everything families and diaspora need to know."
     },
     "focus_keyword": {
       "fr": "système santé Cameroun guide",
@@ -17,11 +17,11 @@
     "secondary_keywords": {
       "fr": [
         "soins à domicile Cameroun",
-        "clinique privée Douala Yaoundé"
+        "hôpitaux Cameroun cliniques privées"
       ],
       "en": [
         "home care Cameroon",
-        "private clinic Douala Yaoundé"
+        "private clinics Cameroon hospitals"
       ]
     },
     "reading_time": 15,
@@ -30,15 +30,23 @@
       "garde-malade",
       "cameroun",
       "système de santé",
+      "hôpitaux",
       "soins à domicile",
-      "hôpital"
+      "cliniques privées"
     ],
     "internal_links": [
       {
         "href": "/services#garde",
         "text": {
-          "fr": "notre service garde-malade",
+          "fr": "notre service de garde-malade",
           "en": "our caregiver service"
+        }
+      },
+      {
+        "href": "/services#auxiliaire",
+        "text": {
+          "fr": "nos auxiliaires de vie",
+          "en": "our home care assistants"
         }
       },
       {
@@ -49,10 +57,10 @@
         }
       },
       {
-        "href": "/blog/combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence",
+        "href": "/blog/organiser-les-soins-d-un-parent-malade-au-cameroun-depuis-la-france-ou-le-canada",
         "text": {
-          "fr": "les tarifs d'un garde-malade à Douala",
-          "en": "caregiver costs in Douala"
+          "fr": "organiser les soins depuis l'étranger",
+          "en": "organising care from abroad"
         }
       }
     ]
@@ -60,19 +68,19 @@
   "hero": {
     "src": "/blog/images/systeme-de-sante-au-cameroun-hopitaux-cliniques-privees-et-soins-a-domicile-ce-q.jpg",
     "alt": {
-      "fr": "Infirmière expliquant le système santé Cameroun guide à une famille dans un hôpital de Douala",
-      "en": "Nurse explaining the healthcare system Cameroon guide to a family at a hospital in Douala"
+      "fr": "Infirmière expliquant le système santé Cameroun guide à une famille à l'Hôpital Général de Douala",
+      "en": "Nurse explaining the healthcare system Cameroon guide to a family at a Douala hospital"
     },
-    "photographer": "Nappy",
-    "photographer_url": "https://unsplash.com/@nappystudio?utm_source=gardemalade&utm_medium=referral",
-    "photo_url": "https://unsplash.com/photos/a-person-holding-a-stethoscope-vkqr2zpOPhQ?utm_source=gardemalade&utm_medium=referral",
-    "unsplash_id": "vkqr2zpOPhQ"
+    "photographer": "CDC",
+    "photographer_url": "https://unsplash.com/@cdc?utm_source=gardemalade&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-woman-with-a-stethoscope-examines-a-womans-arm-R4VUajOucGM?utm_source=gardemalade&utm_medium=referral",
+    "unsplash_id": "R4VUajOucGM"
   },
   "body_images": [],
   "content": {
     "chapeau": {
-      "fr": "Ce système santé Cameroun guide est fait pour toi — que tu sois une famille qui cherche des soins pour un proche à Douala ou à Yaoundé, ou un membre de la diaspora qui essaie de s'y retrouver depuis l'étranger. Entre hôpitaux publics débordés, cliniques privées et soins à domicile, naviguer dans le parcours de santé camerounais demande une vraie connaissance du terrain. On va tout décortiquer ensemble.",
-      "en": "If you've been trying to make sense of the healthcare system Cameroon guide — whether you're based in Douala, Yaoundé, or calling from London or Montreal — you're in the right place. Navigating between public hospitals, private clinics, and home care services can feel overwhelming, especially when you're doing it for a family member. This guide breaks it all down clearly and honestly."
+      "fr": "Ce système santé Cameroun guide, tu en as besoin dès que la maladie frappe un proche — que tu sois à Douala, à Yaoundé ou à des milliers de kilomètres depuis la diaspora. Entre hôpitaux publics souvent saturés, cliniques privées aux tarifs variables et soins à domicile encore méconnus, s'orienter dans le paysage sanitaire camerounais n'est vraiment pas chose facile. On t'explique tout, clairement et sans jargon.",
+      "en": "If you've ever tried to navigate the healthcare system Cameroon guide on behalf of a sick parent back home, you already know how overwhelming it can feel — especially from abroad. Between packed public hospitals, private clinics with wildly varying prices, and a growing home care sector that many families don't even know exists, making the right choice takes information. Here's what you need to know."
     },
     "sections": [
       {
@@ -81,41 +89,41 @@
           "en": "Healthcare system Cameroon guide: how it is structured"
         },
         "body": {
-          "fr": "<p>Le système de santé camerounais est structuré en <strong>trois niveaux</strong> selon le Plan stratégique national de santé numérique : le niveau central (ministère, politiques nationales), le niveau intermédiaire (régions et districts) et le niveau opérationnel (formations sanitaires de base). Tu sais, ici au Cameroun, cette organisation existe sur papier, mais sur le terrain, c'est souvent une autre histoire.</p><p>Au niveau opérationnel, on trouve les <strong>centres de santé intégrés</strong>, les hôpitaux de district, les hôpitaux régionaux et les hôpitaux de référence comme l'<strong>Hôpital Général de Douala</strong>, le <strong>CHU de Yaoundé</strong> ou l'<strong>Hôpital Central de Yaoundé</strong>. À côté du secteur public, les formations privées — confessionnelles et laïques — jouent un rôle majeur dans l'offre de soins, particulièrement dans les grandes villes.</p><p>Le pays compte 10 régions administratives et <strong>189 districts sanitaires</strong>, selon les données de l'OMS. Chaque district est supposé couvrir une population définie avec au moins un hôpital de district et des centres de santé intégrés. En pratique, les disparités entre zones urbaines et rurales restent importantes — les quartiers comme <strong>Makepe à Douala</strong> ou <strong>Ngousso à Yaoundé</strong> ont un accès aux soins bien différent d'un village en zone forestière.</p><p>Pour les familles qui cherchent <a href=\"/services#garde\">notre service garde-malade</a> à domicile, comprendre ce système aide à mieux planifier la prise en charge d'un proche — surtout après une hospitalisation.</p>",
-          "en": "<p>Cameroon's health system is organized into <strong>three tiers</strong> as outlined in the national digital health strategic plan: central level (ministry and national policy), intermediate level (regions and health districts), and operational level (health facilities serving local populations). The country is divided into 10 administrative regions and <strong>189 health districts</strong>, according to WHO data.</p><p>At the facility level, you'll find integrated health centres, district hospitals, regional hospitals, and major referral hospitals such as the <strong>Douala General Hospital</strong>, the <strong>Yaoundé Central Hospital</strong>, and the <strong>Yaoundé University Teaching Hospital (CHU)</strong>. Private facilities — both faith-based and commercial — play an essential role alongside public institutions, especially in urban areas.</p><p>It's worth knowing that the system is bilingual: French-speaking and English-speaking regions each have their own administrative culture, though health policies are national. If you're from the Anglophone regions or supporting a family member there, services in Buea or Bamenda operate under the same national framework but may differ in practice.</p><p>Understanding how the system is structured is the first step. If you're looking to complement hospital care with professional support at home, our <a href=\"/services\">home care services</a> are designed precisely for that transition.</p>"
+          "fr": "<p>Le système de santé au Cameroun est organisé en <strong>trois niveaux</strong> : central, intermédiaire et périphérique. Au sommet, on trouve le ministère de la Santé publique qui définit les politiques nationales. Au niveau intermédiaire, les dix Délégations Régionales de la Santé publique adaptent et coordonnent ces politiques dans chaque région. À la base, les Districts de Santé et les Formations Sanitaires (FOSA) assurent la livraison directe des soins aux populations.</p><p>Le secteur se divise également en <strong>trois sous-secteurs</strong> : public, privé et médecine traditionnelle. Concrètement, cela signifie qu'à Douala ou à Yaoundé, tu peux choisir entre un hôpital public comme l'<strong>Hôpital Général de Douala</strong> ou l'<strong>Hôpital Central de Yaoundé</strong>, une clinique privée comme la <strong>Polyclinique Bonanjo</strong>, ou encore un guérisseur traditionnel reconnu dans ton quartier.</p><p>Selon les données de la source OMS, le Cameroun compte plus de <strong>6 000 formations sanitaires</strong> réparties dans 203 districts de santé, classées en six catégories : hôpitaux généraux, hôpitaux centraux, hôpitaux régionaux, hôpitaux de district, centres de santé médicalisés et centres de santé intégrés. Tu sais, ici au Cameroun, la qualité des soins peut varier considérablement d'un établissement à l'autre — raison de plus pour bien s'informer avant de choisir.</p><p>Pour les familles qui gèrent tout à distance, notre guide sur <a href=\"/blog/organiser-les-soins-d-un-parent-malade-au-cameroun-depuis-la-france-ou-le-canada\">organiser les soins depuis l'étranger</a> peut être un point de départ utile avant même de choisir un établissement.</p>",
+          "en": "<p>Cameroon's health system is built on <strong>three levels</strong>: central, intermediate, and peripheral. The Ministry of Public Health sits at the top, setting national policy and standards. Below it, ten Regional Delegations for Public Health manage implementation across Cameroon's ten regions. At the ground level, health districts and individual health facilities — known as FOSA — deliver direct care to communities.</p><p>The system also runs across <strong>three sub-sectors</strong>: public, private, and traditional medicine. That means whether your parent is in Douala or Yaoundé, they technically have access to a public hospital like the <strong>Hôpital Laquintinie</strong>, a private clinic, or even recognised traditional practitioners.</p><p>According to WHO-sourced data, Cameroon has over <strong>6,000 health facilities</strong> spread across 203 health districts. These are classified into six categories — from general hospitals down to integrated health centres. The reality on the ground, though, is that quality varies significantly between facilities, and knowing the difference before you make a decision genuinely matters.</p><p>If you're managing care from the UK, US or Canada, <a href=\"/blog/organiser-les-soins-d-un-parent-malade-au-cameroun-depuis-la-france-ou-le-canada\">organising care from abroad</a> is a good starting point alongside this guide.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Hôpitaux publics, cliniques privées : que choisir vraiment ?",
-          "en": "Public hospitals vs. private clinics: which one should you choose?"
+          "fr": "Hôpitaux publics et cliniques privées : lequel choisir selon la situation",
+          "en": "Public hospitals vs private clinics in Cameroon: which one is right for your family?"
         },
         "body": {
-          "fr": "<p>Je ne vais pas te mentir, c'est une vraie galère de choisir entre l'hôpital public et la clinique privée quand un proche est malade. Chaque option a ses avantages et ses limites bien concrètes.</p><p>Les <strong>hôpitaux publics</strong> comme l'Hôpital Laquintinie à Douala ou l'Hôpital Central de Yaoundé ont l'avantage d'avoir des plateaux techniques plus complets pour les cas lourds — chirurgie, réanimation, imagerie. Les tarifs y sont théoriquement plus accessibles. Mais les files d'attente peuvent être longues, et le personnel soignant est souvent sous pression. Cécile Atangana, rentrée au mboa depuis Paris pour s'occuper de son père après un accident vasculaire, nous a confié avoir attendu plus de quatre heures aux urgences de l'Hôpital Général de Douala avant une première consultation.</p><p>Les <strong>cliniques privées</strong> — comme la Polyclinique Bonanjo à Douala — offrent généralement un accueil plus rapide, des chambres individuelles et un suivi plus personnalisé. Mais les tarifs sont significativement plus élevés : une nuit en chambre privée peut coûter entre <strong>25 000 et 80 000 FCFA</strong> selon l'établissement et le niveau de soins requis, sans compter les actes médicaux. Avec la vie chère, peu de familles peuvent tenir plusieurs semaines dans ce contexte.</p><p>C'est souvent là que les <strong>soins à domicile</strong> deviennent la solution intermédiaire la plus sage : quitter l'hôpital plus tôt tout en assurant un suivi infirmier et une surveillance continue. Pour comprendre ce que cela coûte réellement, consulte notre article sur <a href=\"/blog/combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence\">les tarifs d'un garde-malade à Douala</a>.</p>",
-          "en": "<p>When a family member needs care, the choice between a public hospital and a private clinic is rarely simple — and for the diaspora managing things from abroad, it can feel impossible without the right information.</p><p><strong>Public hospitals</strong> like the Douala General Hospital or the Yaoundé Central Hospital have the advantage of broader technical capacity for serious cases — surgery, imaging, intensive care — and lower official tariffs. The reality, though, is that these facilities are often overwhelmed. Long waiting times and stretched staff are common, particularly in emergency settings.</p><p><strong>Private clinics</strong> such as Polyclinique Bonanjo in Douala offer faster access, private rooms, and more attentive follow-up care. The trade-off is cost: a single night in a private room can range from <strong>25,000 to 80,000 CFA francs</strong>, before medical procedures. For extended care, that adds up quickly.</p><p>This is where <strong>home care</strong> bridges a real gap. Once a patient is medically stable, bringing them home with a trained caregiver is often safer, more comfortable, and more affordable than an extended private clinic stay. Emmanuel Nkodo, managing his mother's recovery in Yaoundé from his apartment in Lyon, told us that arranging home nursing through GardeMalade gave him peace of mind he simply couldn't get from the hospital alone. You can learn more about how our team supports these transitions on our <a href=\"/services\">services page</a>.</p>"
-        },
-        "image": null
+          "fr": "<p>Je ne vais pas te mentir : choisir entre un hôpital public et une clinique privée au Cameroun, c'est souvent une question de budget autant que de qualité de soins disponible. Les hôpitaux publics — comme l'<strong>Hôpital Laquintinie</strong> à Douala ou le <strong>CHU de Yaoundé</strong> — offrent des soins à des tarifs réglementés, ce qui les rend accessibles à un plus grand nombre. Mais avec la forte affluence de patients, les délais d'attente peuvent être longs et les ressources parfois limitées.</p><p>Les cliniques privées, elles, proposent généralement une prise en charge plus rapide et un cadre plus confortable. Les consultations dans une clinique privée bien équipée à Douala ou Yaoundé peuvent aller de <strong>5 000 à 30 000 FCFA</strong> selon le spécialiste, sans compter les examens complémentaires. Prenons l'exemple de Cécile Atangana, rentrée du mboa depuis Paris pour s'occuper de son père âgé à Ngousso, quartier de Yaoundé : elle a finalement opté pour une clinique privée du côté de Nlongkak pour les consultations spécialisées, tout en complétant avec un garde-malade à domicile pour le suivi quotidien — une combinaison qui lui a permis d'optimiser coûts et qualité de soins.</p><p>La famille, c'est sacré au Cameroun, et personne ne compte ses efforts quand un proche est malade. Mais entre les déplacements en taxi ou en taxi-moto, les consultations répétées et les médicaments, la facture monte vite. C'est là que les soins à domicile entrent en jeu, comme un vrai complément aux soins hospitaliers — et souvent une économie réelle sur le long terme.</p>",
+          "en": "<p>Choosing between a public hospital and a private clinic in Cameroon comes down to two things: how quickly your loved one needs attention, and what the family can realistically afford. Public hospitals like <strong>Hôpital Laquintinie</strong> in Douala or the <strong>CHU de Yaoundé</strong> offer regulated, more affordable fees — but they're often crowded, and waiting times can stretch for hours, sometimes days for specialist appointments.</p><p>Private clinics, on the other hand, generally offer faster access and better comfort. A specialist consultation at a well-equipped private clinic in Douala can range from roughly <strong>5,000 to 30,000 CFA francs</strong>, not including tests or medications. For many diaspora families, the cost feels manageable — especially when you're already paying for flights, accommodation, or international transfers.</p><p>Take Emmanuel Nkodo, based in Lyon, who was coordinating his mother's recovery after surgery at a clinic near Bonapriso in Douala. He combined private clinic follow-ups with <a href=\"/services#garde\">our caregiver service</a> for daily monitoring at home — which actually reduced the number of clinic visits needed. That kind of blended approach is becoming more common, and for good reason: it works.</p>",
+          "image": null
+        }
       },
       {
         "heading": {
           "fr": "Système santé Cameroun guide : la place des soins à domicile",
-          "en": "Healthcare system Cameroon guide: the role of home care"
+          "en": "Healthcare system Cameroon guide: where home care fits in"
         },
         "body": {
-          "fr": "<p>Les soins à domicile ne sont pas encore systématisés dans le système de santé camerounais officiel, mais leur utilité est réelle et reconnue. Quand un patient sort de l'Hôpital Général de Douala après une opération, il a souvent besoin de plusieurs semaines de surveillance : changement de pansements, surveillance des signes vitaux, aide aux gestes du quotidien. Ce rôle, c'est le garde-malade ou l'auxiliaire de vie qui le joue.</p><p>La famille, c'est sacré — et au Cameroun, c'est souvent un proche qui prend ce rôle. Mais quand personne dans la famille n'a de formation médicale, ou quand tout le monde travaille, ou encore quand la famille est à l'étranger, il faut une solution professionnelle. C'est exactement ce que propose GardeMalade Cameroun : des infirmières et auxiliaires de vie formées, disponibles à Douala (Akwa, Bonapriso, Logbessou) et à Yaoundé (Biyem-Assi, Nlongkak, Melen).</p><p>Un garde-malade de nuit coûte généralement entre <strong>15 000 et 30 000 FCFA par nuit</strong> selon le profil du patient et le niveau de compétences requis. Pour une prise en charge à la journée, la fourchette est souvent entre <strong>10 000 et 20 000 FCFA</strong>. Le paiement peut se faire facilement par <strong>Orange Money ou MTN MoMo</strong>, ce qui simplifie les transferts depuis la diaspora.</p><p>Pour les soins post-opératoires spécifiques, notre article dédié sur les <a href=\"/blog/soins-post-operatoires-a-domicile-au-cameroun-ce-que-votre-garde-malade-doit-sav\">soins post-opératoires à domicile au Cameroun</a> détaille ce que ton garde-malade doit savoir. Et si tu veux organiser une prise en charge rapidement, tu peux <a href=\"/contact\">nous contacter</a> directement — on répond sous 24 heures.</p>",
-          "en": "<p>Home care isn't yet formally integrated into Cameroon's official health system, but its importance is growing — and families who've used it rarely look back. When a patient is discharged from a hospital like the Douala General Hospital after surgery or a serious illness, they often need weeks of follow-up: wound dressing changes, vital sign monitoring, help with daily activities, and emotional support.</p><p>In many Cameroonian families, a relative steps in to fill that role. But not every family has someone with the right training, the time, or the physical proximity. This is especially true for the diaspora: when you're in the UK or Canada and your parent is recovering in Yaoundé, you can't be there every day. A professional caregiver becomes not just helpful — it becomes essential.</p><p>At GardeMalade Cameroun, we provide trained nurses and caregivers across Douala and Yaoundé. Night care typically runs between <strong>15,000 and 30,000 CFA francs per night</strong> depending on the patient's needs, while daytime support ranges from <strong>10,000 to 20,000 CFA francs</strong>. Payment via <strong>Orange Money or MTN MoMo</strong> makes it straightforward for families sending money from abroad.</p><p>If you're ready to arrange care for a loved one, <a href=\"/contact\">reach out to us</a> and we'll assess the situation and find the right caregiver within 24 hours. On est ensemble — we're here to help you every step of the way.</p>"
+          "fr": "<p>Le soin à domicile reste encore trop peu connu dans le paysage sanitaire camerounais, alors qu'il répond à un besoin réel et croissant. Après une hospitalisation à l'<strong>Hôpital Général de Douala</strong>, par exemple, les patients sortent souvent rapidement — parfois trop tôt au goût des familles — avec des prescriptions à suivre, des pansements à changer, une mobilité réduite. Qui surveille tout ça à la maison quand la famille travaille ?</p><p>C'est exactement la mission d'un <strong>garde-malade ou d'un auxiliaire de vie à domicile</strong> : assurer la continuité des soins entre l'hôpital et le retour à la vie normale. À Douala comme à Yaoundé, les prestataires sérieux proposent des profils variés :</p><ul><li>Garde-malade de nuit ou de jour (surveillance, confort, hygiène)</li><li>Auxiliaire de vie (accompagnement quotidien, aide aux repas, mobilité)</li><li>Infirmier à domicile pour les soins médicaux (injections, pansements, suivi de traitement)</li></ul><p>Avec la vie chère et les distances parfois importantes à parcourir pour rejoindre un hôpital depuis des quartiers comme <strong>Makepe</strong> ou <strong>Logbessou</strong> à Douala, avoir quelqu'un de qualifié à domicile change vraiment la donne. Les tarifs varient selon le profil et la durée : comptez généralement entre <strong>15 000 et 40 000 FCFA par jour</strong> pour un garde-malade, selon le niveau de qualification et les besoins spécifiques.</p><p>Pour en savoir plus sur nos profils disponibles et les modalités de prise en charge, <a href=\"/services#auxiliaire\">consultez notre page services</a>. Et si tu souhaites faire le point sur une situation précise, n'hésite pas à <a href=\"/contact\">nous contacter</a> — on répond vite et on t'accompagne étape par étape.</p>",
+          "en": "<p>Home care is still underused in Cameroon's health ecosystem — which is a shame, because it genuinely fills a gap that hospitals and clinics can't always cover. After a stay at a public hospital, patients are often discharged quickly, sometimes before the family feels ready. Dressings need changing, medications need monitoring, and mobility is often limited for weeks.</p><p>That's exactly where a <strong>garde-malade or home care assistant</strong> makes a difference. Whether your relative is recovering in <strong>Akwa</strong> or convalescing in <strong>Biyem-Assi</strong> in Yaoundé, having a trained professional at home bridges the gap between hospital discharge and full recovery.</p><p>Home care in Cameroon typically covers:</p><ul><li>Day or night caregiving (monitoring, hygiene, comfort)</li><li>Auxiliary life assistance (meals, mobility, companionship)</li><li>Nursing care at home (injections, wound care, medication follow-up)</li></ul><p>Rates vary depending on qualifications and hours, but expect to budget roughly <strong>15,000 to 40,000 CFA francs per day</strong> for a qualified caregiver. Payment is increasingly flexible — many families use <strong>Orange Money or MTN MoMo</strong> transfers, making it easier to pay from abroad without the usual banking friction.</p><p>Explore the full range of profiles available through <a href=\"/services#auxiliaire\">our home care assistants page</a>, or <a href=\"/contact\">reach out to us directly</a> — we'll help you find the right fit quickly.</p>"
         },
         "image": null
       },
       {
         "heading": {
-          "fr": "Protection financière et assurance maladie : l'état des lieux",
-          "en": "Health financing and insurance in Cameroon: the real picture"
+          "fr": "Payer les soins au Cameroun : options pratiques pour les familles et la diaspora",
+          "en": "Paying for healthcare in Cameroon: practical options for families at home and abroad"
         },
         "body": {
-          "fr": "<p>Un point que beaucoup ignorent : selon les données de l'OMS et du ministère de la Santé publique du Cameroun, seulement environ <strong>2 % de la population</strong> bénéficie d'un mécanisme de couverture du risque maladie, et les paiements directs représentaient environ <strong>70 % des dépenses courantes de santé</strong> (données CNS 2012, citées dans la matrice de progrès en financement de la santé du Cameroun 2024). Cela signifie concrètement que la grande majorité des Camerounais paient leurs soins de leur poche — ce n'est pas chose facile quand une hospitalisation peut vider les économies d'une famille entière.</p><p>Le gouvernement camerounais a développé une <strong>Stratégie de Financement de la Santé 2020-2030</strong> avec pour objectif d'élargir la couverture et de réduire le poids des paiements directs d'ici 2030. Des initiatives comme le financement basé sur la performance (FBP) ou les chèques santé existent, mais leur déploiement reste limité à ce stade.</p><p>Pour les familles de la diaspora, cette réalité rend d'autant plus importante la planification anticipée des soins. Payer les frais médicaux depuis la France ou le Canada via <strong>Orange Money ou MTN MoMo</strong> est aujourd'hui possible et courant — mais organiser les soins en amont évite les situations d'urgence coûteuses. Pour aller plus loin sur ce sujet, notre article sur le <a href=\"/blog/financer-les-soins-de-sante-d-un-parent-au-cameroun-depuis-la-france-options-et-\">financement des soins depuis la France</a> te donnera des options concrètes.</p>",
-          "en": "<p>Here's something that often surprises people unfamiliar with Cameroon's health landscape: according to WHO-cited government data, only around <strong>2% of the population</strong> is covered by any form of health insurance mechanism, and out-of-pocket payments accounted for approximately <strong>70% of current health spending</strong> (CNS 2012 data, referenced in Cameroon's 2024 health financing progress matrix). This means most Cameroonian families pay for healthcare directly from their own funds — every consultation, every prescription, every night in a hospital bed.</p><p>The government's <strong>Health Financing Strategy 2020–2030</strong> aims to change this, with goals to expand coverage and reduce financial hardship for households. Performance-based financing and subsidized care initiatives exist, but their reach is still limited across the country.</p><p>For diaspora families, this context matters. It reinforces why proactive planning — arranging care before a crisis, not during one — saves both money and stress. Transferring funds via <strong>Orange Money or MTN MoMo</strong> to cover home care costs is now routine and reliable. If you'd like guidance on how to manage this practically, our team is happy to walk you through the options. <a href=\"/contact\">Get in touch with us</a> and we'll help you build a plan that works for your family's situation.</p>"
+          "fr": "<p>La question du paiement des soins est souvent celle qui coince le plus, surtout quand on est loin. Le système de santé au Cameroun fonctionne encore largement sur le principe du <strong>paiement direct</strong> (out-of-pocket) : tu paies au moment de la consultation, avant l'examen ou avant d'obtenir les médicaments. Peu de Camerounais disposent d'une assurance maladie privée, et la couverture sociale reste limitée pour une grande partie de la population.</p><p>Pour les familles sur place, les paiements se font en espèces ou via <strong>Orange Money et MTN MoMo</strong>, des solutions de plus en plus acceptées même dans les cliniques privées. Pour la diaspora qui gère les soins à distance, ces mêmes plateformes Mobile Money permettent d'envoyer des fonds rapidement à un proche ou directement à un prestataire de soins.</p><p>Hervé Tchamba, 68 ans, résident d'Akwa à Douala et récemment opéré à la Polyclinique Bonanjo, a pu bénéficier d'un suivi post-opératoire à domicile organisé par son fils vivant à Montréal. Ce dernier a réglé les premières semaines de garde-malade directement par virement MTN MoMo, évitant ainsi les délais et les complications bancaires. On est ensemble — c'est tout l'esprit du service que nous proposons chez GardeMalade Cameroun.</p><p>Si tu veux comprendre en détail comment structurer le budget des soins à domicile, notre article sur le <a href=\"/blog/payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon\">paiement des soins à domicile depuis l'étranger</a> te donnera toutes les clés. Et pour toute question sur ta situation, <a href=\"/contact\">contacte-nous directement</a>.</p>",
+          "en": "<p>One of the biggest pain points for diaspora families is figuring out how to pay for care in Cameroon from thousands of kilometres away. The Cameroonian health system still runs largely on <strong>direct out-of-pocket payments</strong> — you pay before consultations, before tests, and before you leave the pharmacy. Private health insurance coverage remains limited for most of the population.</p><p>On the ground, payments happen in cash or increasingly via <strong>Orange Money and MTN MoMo</strong>, which are now accepted at many private clinics and by most home care providers. For the diaspora, these same mobile money platforms are a game-changer: you can transfer funds to a family member or directly to a caregiver in minutes, without the delays of international bank transfers.</p><p>For a deeper look at how to budget and transfer payments for home care from France, the UK or North America, our article on <a href=\"/blog/payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon\">paying for home care in Cameroon from abroad</a> walks you through every step. When you're ready to get started, <a href=\"/contact\">contact us</a> — we'll make the process as smooth as possible for you and your family.</p>"
         },
         "image": null
       }
@@ -123,22 +131,12 @@
     "faq": [
       {
         "question": {
-          "fr": "Combien coûte une consultation dans un hôpital public au Cameroun ?",
-          "en": "How much does a consultation cost at a public hospital in Cameroon?"
+          "fr": "Combien coûte une consultation dans une clinique privée au Cameroun ?",
+          "en": "How much does a private clinic consultation cost in Cameroon?"
         },
         "answer": {
-          "fr": "Les tarifs varient selon l'établissement et le niveau de soin. Dans un hôpital de district, une consultation peut coûter entre 1 000 et 3 000 FCFA. Dans un hôpital de référence comme l'Hôpital Général de Douala ou le CHU de Yaoundé, le tarif monte selon les actes réalisés. Les examens complémentaires (analyses, imagerie) sont facturés séparément et peuvent représenter le poste de dépense le plus lourd pour les familles.",
-          "en": "Fees vary by facility level. At a district hospital, a basic consultation may cost between 1,000 and 3,000 CFA francs. At major referral hospitals like the Douala General Hospital or Yaoundé CHU, tariffs increase depending on the type of care. Diagnostic tests — blood work, scans — are billed separately and often represent the largest cost for families."
-        }
-      },
-      {
-        "question": {
-          "fr": "Quelle est la différence entre un garde-malade et une infirmière à domicile au Cameroun ?",
-          "en": "What is the difference between a caregiver and a home nurse in Cameroon?"
-        },
-        "answer": {
-          "fr": "Un garde-malade assure la surveillance, l'accompagnement et l'aide aux gestes du quotidien (toilette, repas, mobilisation). Une infirmière à domicile, en plus de ces tâches, peut réaliser des actes médicaux : piqûres, perfusions, changements de pansements complexes, surveillance post-opératoire. Selon l'état du patient, les deux profils peuvent être nécessaires à différents moments de la récupération.",
-          "en": "A caregiver provides supervision, companionship, and help with daily activities such as bathing, meals, and mobility. A home nurse can do all of that plus perform medical procedures: injections, IV care, wound dressing, post-operative monitoring. Depending on the patient's condition, both profiles may be needed at different stages of recovery."
+          "fr": "Le tarif d'une consultation dans une clinique privée à Douala ou Yaoundé varie selon la spécialité et l'établissement. En médecine générale, comptez entre 5 000 et 15 000 FCFA. Pour un spécialiste (cardiologue, neurologue, etc.), la fourchette monte généralement entre 15 000 et 30 000 FCFA, hors examens complémentaires. Les hôpitaux publics comme l'Hôpital Général de Douala appliquent des tarifs réglementés, souvent inférieurs.",
+          "en": "A general practice consultation at a private clinic in Douala or Yaoundé typically costs between 5,000 and 15,000 CFA francs. Specialist consultations — cardiology, neurology, orthopaedics — generally range from 15,000 to 30,000 CFA francs, not including additional tests. Public hospitals apply regulated fees, which are usually lower but come with longer waiting times."
         }
       },
       {
@@ -147,8 +145,18 @@
           "en": "How do I find a reliable caregiver in Douala or Yaoundé?"
         },
         "answer": {
-          "fr": "Passe par un service professionnel structuré plutôt que par le bouche-à-oreille seul. GardeMalade Cameroun vérifie les diplômes, les références et l'expérience de chaque intervenant avant de les proposer à une famille. Tu peux faire une demande directement en ligne ou par téléphone, et obtenir une réponse sous 24 heures. Le paiement se fait par Orange Money, MTN MoMo ou virement.",
-          "en": "Use a structured, vetted service rather than relying solely on word of mouth. GardeMalade Cameroun screens all caregivers — verifying qualifications, references, and experience — before placing them with families. You can submit a request online or by phone and receive a response within 24 hours. Payment is accepted via Orange Money, MTN MoMo, or bank transfer."
+          "fr": "Le meilleur moyen est de passer par un service spécialisé comme GardeMalade Cameroun, qui sélectionne et vérifie les profils (expérience, références, formation). Évitez les recrutements informels sans vérification d'antécédents. Pour vous aider à poser les bonnes questions avant de choisir, consultez notre guide sur les 15 questions à poser à un garde-malade avant de le recruter. Le bouche-à-oreille reste courant mais insuffisant seul.",
+          "en": "The most reliable approach is to use a specialist provider like GardeMalade Cameroun, which screens caregivers for experience, references and qualifications. Informal arrangements — through neighbours or social media posts — carry real risks when someone's health is at stake. Look for a provider who can give you a caregiver profile, explain their vetting process, and offer ongoing support if something isn't working."
+        }
+      },
+      {
+        "question": {
+          "fr": "Quelle est la différence entre un garde-malade et un auxiliaire de vie au Cameroun ?",
+          "en": "What is the difference between a garde-malade and an auxiliaire de vie in Cameroon?"
+        },
+        "answer": {
+          "fr": "Un garde-malade assure principalement la surveillance et le confort d'un patient malade ou convalescent : aide à l'hygiène, présence de nuit, signalement de tout changement d'état. Un auxiliaire de vie accompagne au quotidien une personne en perte d'autonomie — souvent une personne âgée — dans les gestes du quotidien (repas, déplacements, stimulation). Les deux rôles sont complémentaires et peuvent être combinés selon les besoins.",
+          "en": "A garde-malade focuses on monitoring and comforting a sick or post-operative patient — helping with hygiene, staying overnight, and alerting the family or medical team to any changes. An auxiliaire de vie supports someone with long-term loss of independence — often an elderly person — with daily tasks like meals, movement and social engagement. The two roles are complementary and are often combined depending on the patient's needs."
         }
       },
       {
@@ -157,34 +165,34 @@
           "en": "Can I arrange home care in Cameroon from France, Canada or the UK?"
         },
         "answer": {
-          "fr": "Oui, absolument. Beaucoup de familles de la diaspora gèrent les soins d'un parent au Cameroun depuis l'étranger. GardeMalade Cameroun est habituée à travailler avec ces familles : tu peux nous contacter par WhatsApp, email ou téléphone, régler par Orange Money ou MTN MoMo, et recevoir des comptes-rendus réguliers sur l'état de ton proche. L'essentiel est de prendre contact dès que possible pour anticiper.",
-          "en": "Yes, absolutely. Many diaspora families manage care for a parent or relative in Cameroon remotely. GardeMalade Cameroun works regularly with families based in France, Canada, the UK, and beyond. You can reach us via WhatsApp, email, or phone, pay through Orange Money or MTN MoMo, and receive regular updates on your loved one's condition. The key is to reach out early so we can plan ahead."
+          "fr": "Oui, tout à fait. GardeMalade Cameroun accompagne régulièrement des familles de la diaspora qui gèrent les soins d'un proche à distance. Les échanges se font par WhatsApp, appel vidéo ou email. Le paiement peut être effectué par Orange Money, MTN MoMo ou virement bancaire international. Nous vous envoyons des comptes rendus réguliers pour que vous restiez informé à chaque étape, même depuis l'autre bout du monde.",
+          "en": "Absolutely. GardeMalade Cameroun regularly works with diaspora families based in France, Canada, the UK and the US. Everything can be arranged remotely via WhatsApp, video call or email. Payment is accepted via Orange Money, MTN MoMo or international bank transfer. We provide regular updates so you stay informed at every step — even when you're thousands of miles away."
         }
       },
       {
         "question": {
-          "fr": "Est-ce qu'il existe une assurance maladie universelle au Cameroun ?",
-          "en": "Is there universal health insurance in Cameroon?"
+          "fr": "Le système de santé public au Cameroun est-il gratuit ?",
+          "en": "Is the public healthcare system in Cameroon free of charge?"
         },
         "answer": {
-          "fr": "Pas encore au sens plein du terme. Selon les données officielles citées par l'OMS, environ 2 % seulement de la population bénéficie d'un mécanisme de couverture du risque maladie. Le gouvernement a lancé une Stratégie de Financement de la Santé 2020-2030 pour élargir cette couverture, mais la majorité des Camerounais paient encore leurs soins directement. C'est pourquoi l'anticipation et la planification financière sont si importantes.",
-          "en": "Not yet in a comprehensive sense. According to official data cited by the WHO, only around 2% of the population is covered by any health risk protection mechanism. The government's Health Financing Strategy 2020–2030 aims to expand coverage significantly, but most Cameroonians currently pay for care out-of-pocket. This makes financial planning and early care arrangements all the more important for families."
+          "fr": "Non, le système de santé public au Cameroun n'est pas gratuit. Les consultations, examens et médicaments sont facturés, même dans les hôpitaux publics, bien que les tarifs soient réglementés et généralement inférieurs à ceux du secteur privé. Il n'existe pas de couverture universelle obligatoire pour l'ensemble de la population. Certaines catégories (enfants de moins de 5 ans, femmes enceintes selon les programmes) peuvent bénéficier de tarifs préférentiels dans certains établissements.",
+          "en": "No, public healthcare in Cameroon is not free. Consultations, tests and medications are all charged, even in public hospitals — though fees are regulated and typically lower than in private facilities. There is no universal mandatory health coverage for the general population. Some categories, such as children under five or pregnant women under specific programmes, may benefit from reduced fees in certain facilities."
         }
       },
       {
         "question": {
-          "fr": "Combien coûte un garde-malade à domicile au Cameroun par nuit ?",
-          "en": "How much does overnight home care cost in Cameroon?"
+          "fr": "Combien coûte un garde-malade à domicile au Cameroun par jour ?",
+          "en": "How much does a home caregiver cost per day in Cameroon?"
         },
         "answer": {
-          "fr": "Un garde-malade de nuit à domicile au Cameroun coûte généralement entre 15 000 et 30 000 FCFA par nuit, selon le niveau de compétences requis et la complexité de la situation du patient. Pour une aide à la journée sans actes médicaux, la fourchette tourne autour de 10 000 à 20 000 FCFA. Ces tarifs varient selon que vous êtes à Douala, Yaoundé, et selon l'expérience du professionnel.",
-          "en": "Overnight home care in Cameroon typically costs between 15,000 and 30,000 CFA francs per night, depending on the level of skill required and the patient's complexity. Daytime support without medical procedures generally ranges from 10,000 to 20,000 CFA francs. Rates may vary between Douala and Yaoundé and based on the caregiver's experience and qualifications."
+          "fr": "Les tarifs d'un garde-malade à domicile au Cameroun varient selon le niveau de qualification, les horaires (jour ou nuit) et la nature des soins requis. En général, comptez entre 15 000 et 40 000 FCFA par jour. Un profil infirmier ou avec spécialisation (soins post-opératoires, gériatrie) sera dans la fourchette haute. Pour une estimation personnalisée selon la situation de votre proche, contactez GardeMalade Cameroun directement.",
+          "en": "Home caregiver rates in Cameroon typically range from 15,000 to 40,000 CFA francs per day, depending on qualifications, schedule (day or night shifts) and the type of care needed. Profiles with nursing backgrounds or specialisations — post-operative care, elderly support — sit at the higher end of that range. Contact GardeMalade Cameroun for a personalised quote based on your family's specific situation."
         }
       }
     ],
     "conclusion": {
-      "fr": "<p>Naviguer dans le système de santé camerounais — entre l'Hôpital Laquintinie, la Polyclinique Bonanjo et les solutions à domicile — n'est pas une mince affaire. Ce système santé Cameroun guide t'a donné les clés essentielles : comment le système est organisé, les différences réelles entre public et privé, et pourquoi les soins à domicile sont souvent la meilleure option de continuité après une hospitalisation. Ce n'est pas chose facile quand on gère ça seul, surtout depuis l'étranger. Mais tu n'as pas à le faire seul. Chez GardeMalade Cameroun, on accompagne des familles à Douala, à Yaoundé et celles de la diaspora depuis des années. On est là pour trouver la bonne personne, au bon moment, avec le bon niveau de compétences. <a href=\"/contact\">Contacte-nous</a> dès aujourd'hui pour une évaluation gratuite de la situation de ton proche — on te répond sous 24 heures, que tu sois à Bonapriso ou à Paris.</p>",
-      "en": "<p>Understanding the healthcare system Cameroon guide — from public hospitals to private clinics and home care — gives you real power when it comes to making decisions for someone you love. The system has genuine strengths and real limitations, and knowing both helps you plan better. Whether your parent just left the Yaoundé Central Hospital after surgery, or you're trying to coordinate care from thousands of kilometres away, you don't have to figure this out alone. GardeMalade Cameroun exists precisely for moments like these — to connect families with trusted, trained caregivers and to make the transition from hospital to home as smooth as possible. Reach out to us through our <a href=\"/contact\">contact page</a> and we'll get back to you within 24 hours with a personalised assessment and next steps. Whatever the situation, we're here for you.</p>"
+      "fr": "<p>Le système de santé au Cameroun, avec ses hôpitaux publics, ses cliniques privées et ses prestataires de soins à domicile, offre davantage de possibilités qu'on ne le croit souvent. La clé, c'est de connaître les options disponibles pour faire les bons choix au bon moment — surtout quand la santé d'un proche est en jeu. Que tu sois à Douala, à Yaoundé ou à l'autre bout du monde depuis la diaspora, tu n'as pas à gérer tout ça seul.</p><p>Chez GardeMalade Cameroun, nous sommes là pour t'aider à naviguer dans cet environnement : trouver le bon profil de garde-malade, coordonner avec les équipes médicales, et assurer un suivi sérieux à domicile. On est ensemble, et c'est ça qui compte. Prends un moment pour <a href=\"/contact\">nous contacter</a> — une évaluation gratuite de ta situation, sans engagement, pour qu'on construise ensemble la meilleure solution pour ta famille.</p>",
+      "en": "<p>Cameroon's healthcare system is more layered than many families realise — and understanding how it works is the first step to making confident decisions when someone you love needs care. Between public hospitals, private clinics and a growing home care sector, there are real options available, even if navigating them from abroad can feel daunting.</p><p>At GardeMalade Cameroun, we help families at home and in the diaspora find qualified caregivers, coordinate with medical teams, and ensure proper follow-up after hospital discharge. You don't have to figure this out alone. <a href=\"/contact\">Get in touch with us</a> for a free, no-obligation assessment — we'll listen to your situation and help you find the right care solution, wherever you are in the world.</p>"
     },
     "cta": {
       "text": {
@@ -196,56 +204,42 @@
   },
   "sources": [
     {
-      "title": "Plan stratégique national de santé numérique du Cameroun",
-      "url": "https://files.aho.afro.who.int/afahobckpcontainer/production/files/CIS_PLAN_STRATEGIQUE_DE_SANTE___NUMERIQUE.pdf",
-      "org": "OMS Bureau Afrique"
+      "title": "POLITIQUE NATIONALE D'AMELIORATION DE LA QUALITE DES SOINS ET SERVICES DE SANTE AU CAMEROUN",
+      "url": "https://extranet.who.int/uhcpartnershiplivemonitoring/system/files/doc_attachments/POLITIQUE%20QUALITE%20DRAFT%20%20CMR%2006.06.24%20Finalis%C3%A9.pdf",
+      "org": "Ministère de la Santé Publique du Cameroun / OMS"
     },
     {
-      "title": "PRIMARY HEALTH CARE SYSTEMS (PRIMASYS) — Cameroon",
-      "url": "https://iris.who.int/server/api/core/bitstreams/8d3ff3a9-8be8-494f-973d-9855e0eacac2/content",
-      "org": "OMS"
+      "title": "Redistributive effects of health care out-of-pocket payments in Cameroon",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8522243",
+      "org": "PubMed Central / NCBI"
     },
     {
-      "title": "Matrice des progrès en matière de financement de la santé — Cameroun 2024",
-      "url": "https://extranet.who.int/uhcpartnershiplivemonitoring/system/files/doc_attachments/MATRICE_DES_PROGRES_EN_MATIERE_DE_FINANCEMENT_DE_LA_SANTE_CAMEROUN_version_Finale_%28Nov%29_0.pdf",
-      "org": "OMS / Ministère de la Santé publique du Cameroun"
+      "title": "Building medical oxygen systems in a resource-limited setting: the case of Cameroon",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11825122",
+      "org": "PubMed Central / NCBI"
     },
     {
-      "title": "Exploring patient and provider perspectives on health in Cameroon",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255117",
-      "org": "PMC / NCBI"
-    },
-    {
-      "title": "Stratégie Sectorielle de Santé 2016-2027 — Cameroun",
-      "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CMR_Cameroon_Strategie-Sectorielle-De-Sante_2016.pdf",
-      "org": "Ministère de la Santé publique du Cameroun / OMS"
+      "title": "Plan Stratégique National de Transfusion Sanguine 2022-2026",
+      "url": "https://extranet.who.int/uhcpartnershiplivemonitoring/system/files/doc_attachments/PNS%20TS%202022-2026%20_Final_Version%20du%2024%20Janvier%202024.pdf",
+      "org": "Ministère de la Santé Publique du Cameroun / OMS"
     }
   ],
   "related": [
-    "combien-coute-un-garde-malade-a-douala-en-2025-tarifs-et-ce-qui-les-influence",
-    "soins-post-operatoires-a-domicile-au-cameroun-ce-que-votre-garde-malade-doit-sav",
-    "financer-les-soins-de-sante-d-un-parent-au-cameroun-depuis-la-france-options-et-"
+    "organiser-les-soins-d-un-parent-malade-au-cameroun-depuis-la-france-ou-le-canada",
+    "payer-les-soins-a-domicile-au-cameroun-depuis-l-etranger-mobile-money-orange-mon",
+    "15-questions-a-poser-a-un-garde-malade-avant-de-le-recruter-au-cameroun",
+    "soins-a-domicile-au-cameroun-combien-prevoir-pour-une-semaine-de-soins-post-oper"
   ],
   "schema": {
     "faq_items": [
       {
         "question": {
-          "fr": "Combien coûte une consultation dans un hôpital public au Cameroun ?",
-          "en": "How much does a consultation cost at a public hospital in Cameroon?"
+          "fr": "Combien coûte une consultation dans une clinique privée au Cameroun ?",
+          "en": "How much does a private clinic consultation cost in Cameroon?"
         },
         "answer": {
-          "fr": "Les tarifs varient selon l'établissement et le niveau de soin. Dans un hôpital de district, une consultation peut coûter entre 1 000 et 3 000 FCFA. Dans un hôpital de référence comme l'Hôpital Général de Douala ou le CHU de Yaoundé, le tarif monte selon les actes réalisés. Les examens complémentaires (analyses, imagerie) sont facturés séparément et peuvent représenter le poste de dépense le plus lourd pour les familles.",
-          "en": "Fees vary by facility level. At a district hospital, a basic consultation may cost between 1,000 and 3,000 CFA francs. At major referral hospitals like the Douala General Hospital or Yaoundé CHU, tariffs increase depending on the type of care. Diagnostic tests — blood work, scans — are billed separately and often represent the largest cost for families."
-        }
-      },
-      {
-        "question": {
-          "fr": "Quelle est la différence entre un garde-malade et une infirmière à domicile au Cameroun ?",
-          "en": "What is the difference between a caregiver and a home nurse in Cameroon?"
-        },
-        "answer": {
-          "fr": "Un garde-malade assure la surveillance, l'accompagnement et l'aide aux gestes du quotidien (toilette, repas, mobilisation). Une infirmière à domicile, en plus de ces tâches, peut réaliser des actes médicaux : piqûres, perfusions, changements de pansements complexes, surveillance post-opératoire. Selon l'état du patient, les deux profils peuvent être nécessaires à différents moments de la récupération.",
-          "en": "A caregiver provides supervision, companionship, and help with daily activities such as bathing, meals, and mobility. A home nurse can do all of that plus perform medical procedures: injections, IV care, wound dressing, post-operative monitoring. Depending on the patient's condition, both profiles may be needed at different stages of recovery."
+          "fr": "Le tarif d'une consultation dans une clinique privée à Douala ou Yaoundé varie selon la spécialité et l'établissement. En médecine générale, comptez entre 5 000 et 15 000 FCFA. Pour un spécialiste (cardiologue, neurologue, etc.), la fourchette monte généralement entre 15 000 et 30 000 FCFA, hors examens complémentaires. Les hôpitaux publics comme l'Hôpital Général de Douala appliquent des tarifs réglementés, souvent inférieurs.",
+          "en": "A general practice consultation at a private clinic in Douala or Yaoundé typically costs between 5,000 and 15,000 CFA francs. Specialist consultations — cardiology, neurology, orthopaedics — generally range from 15,000 to 30,000 CFA francs, not including additional tests. Public hospitals apply regulated fees, which are usually lower but come with longer waiting times."
         }
       },
       {
@@ -254,8 +248,18 @@
           "en": "How do I find a reliable caregiver in Douala or Yaoundé?"
         },
         "answer": {
-          "fr": "Passe par un service professionnel structuré plutôt que par le bouche-à-oreille seul. GardeMalade Cameroun vérifie les diplômes, les références et l'expérience de chaque intervenant avant de les proposer à une famille. Tu peux faire une demande directement en ligne ou par téléphone, et obtenir une réponse sous 24 heures. Le paiement se fait par Orange Money, MTN MoMo ou virement.",
-          "en": "Use a structured, vetted service rather than relying solely on word of mouth. GardeMalade Cameroun screens all caregivers — verifying qualifications, references, and experience — before placing them with families. You can submit a request online or by phone and receive a response within 24 hours. Payment is accepted via Orange Money, MTN MoMo, or bank transfer."
+          "fr": "Le meilleur moyen est de passer par un service spécialisé comme GardeMalade Cameroun, qui sélectionne et vérifie les profils (expérience, références, formation). Évitez les recrutements informels sans vérification d'antécédents. Pour vous aider à poser les bonnes questions avant de choisir, consultez notre guide sur les 15 questions à poser à un garde-malade avant de le recruter. Le bouche-à-oreille reste courant mais insuffisant seul.",
+          "en": "The most reliable approach is to use a specialist provider like GardeMalade Cameroun, which screens caregivers for experience, references and qualifications. Informal arrangements — through neighbours or social media posts — carry real risks when someone's health is at stake. Look for a provider who can give you a caregiver profile, explain their vetting process, and offer ongoing support if something isn't working."
+        }
+      },
+      {
+        "question": {
+          "fr": "Quelle est la différence entre un garde-malade et un auxiliaire de vie au Cameroun ?",
+          "en": "What is the difference between a garde-malade and an auxiliaire de vie in Cameroon?"
+        },
+        "answer": {
+          "fr": "Un garde-malade assure principalement la surveillance et le confort d'un patient malade ou convalescent : aide à l'hygiène, présence de nuit, signalement de tout changement d'état. Un auxiliaire de vie accompagne au quotidien une personne en perte d'autonomie — souvent une personne âgée — dans les gestes du quotidien (repas, déplacements, stimulation). Les deux rôles sont complémentaires et peuvent être combinés selon les besoins.",
+          "en": "A garde-malade focuses on monitoring and comforting a sick or post-operative patient — helping with hygiene, staying overnight, and alerting the family or medical team to any changes. An auxiliaire de vie supports someone with long-term loss of independence — often an elderly person — with daily tasks like meals, movement and social engagement. The two roles are complementary and are often combined depending on the patient's needs."
         }
       },
       {
@@ -264,28 +268,28 @@
           "en": "Can I arrange home care in Cameroon from France, Canada or the UK?"
         },
         "answer": {
-          "fr": "Oui, absolument. Beaucoup de familles de la diaspora gèrent les soins d'un parent au Cameroun depuis l'étranger. GardeMalade Cameroun est habituée à travailler avec ces familles : tu peux nous contacter par WhatsApp, email ou téléphone, régler par Orange Money ou MTN MoMo, et recevoir des comptes-rendus réguliers sur l'état de ton proche. L'essentiel est de prendre contact dès que possible pour anticiper.",
-          "en": "Yes, absolutely. Many diaspora families manage care for a parent or relative in Cameroon remotely. GardeMalade Cameroun works regularly with families based in France, Canada, the UK, and beyond. You can reach us via WhatsApp, email, or phone, pay through Orange Money or MTN MoMo, and receive regular updates on your loved one's condition. The key is to reach out early so we can plan ahead."
+          "fr": "Oui, tout à fait. GardeMalade Cameroun accompagne régulièrement des familles de la diaspora qui gèrent les soins d'un proche à distance. Les échanges se font par WhatsApp, appel vidéo ou email. Le paiement peut être effectué par Orange Money, MTN MoMo ou virement bancaire international. Nous vous envoyons des comptes rendus réguliers pour que vous restiez informé à chaque étape, même depuis l'autre bout du monde.",
+          "en": "Absolutely. GardeMalade Cameroun regularly works with diaspora families based in France, Canada, the UK and the US. Everything can be arranged remotely via WhatsApp, video call or email. Payment is accepted via Orange Money, MTN MoMo or international bank transfer. We provide regular updates so you stay informed at every step — even when you're thousands of miles away."
         }
       },
       {
         "question": {
-          "fr": "Est-ce qu'il existe une assurance maladie universelle au Cameroun ?",
-          "en": "Is there universal health insurance in Cameroon?"
+          "fr": "Le système de santé public au Cameroun est-il gratuit ?",
+          "en": "Is the public healthcare system in Cameroon free of charge?"
         },
         "answer": {
-          "fr": "Pas encore au sens plein du terme. Selon les données officielles citées par l'OMS, environ 2 % seulement de la population bénéficie d'un mécanisme de couverture du risque maladie. Le gouvernement a lancé une Stratégie de Financement de la Santé 2020-2030 pour élargir cette couverture, mais la majorité des Camerounais paient encore leurs soins directement. C'est pourquoi l'anticipation et la planification financière sont si importantes.",
-          "en": "Not yet in a comprehensive sense. According to official data cited by the WHO, only around 2% of the population is covered by any health risk protection mechanism. The government's Health Financing Strategy 2020–2030 aims to expand coverage significantly, but most Cameroonians currently pay for care out-of-pocket. This makes financial planning and early care arrangements all the more important for families."
+          "fr": "Non, le système de santé public au Cameroun n'est pas gratuit. Les consultations, examens et médicaments sont facturés, même dans les hôpitaux publics, bien que les tarifs soient réglementés et généralement inférieurs à ceux du secteur privé. Il n'existe pas de couverture universelle obligatoire pour l'ensemble de la population. Certaines catégories (enfants de moins de 5 ans, femmes enceintes selon les programmes) peuvent bénéficier de tarifs préférentiels dans certains établissements.",
+          "en": "No, public healthcare in Cameroon is not free. Consultations, tests and medications are all charged, even in public hospitals — though fees are regulated and typically lower than in private facilities. There is no universal mandatory health coverage for the general population. Some categories, such as children under five or pregnant women under specific programmes, may benefit from reduced fees in certain facilities."
         }
       },
       {
         "question": {
-          "fr": "Combien coûte un garde-malade à domicile au Cameroun par nuit ?",
-          "en": "How much does overnight home care cost in Cameroon?"
+          "fr": "Combien coûte un garde-malade à domicile au Cameroun par jour ?",
+          "en": "How much does a home caregiver cost per day in Cameroon?"
         },
         "answer": {
-          "fr": "Un garde-malade de nuit à domicile au Cameroun coûte généralement entre 15 000 et 30 000 FCFA par nuit, selon le niveau de compétences requis et la complexité de la situation du patient. Pour une aide à la journée sans actes médicaux, la fourchette tourne autour de 10 000 à 20 000 FCFA. Ces tarifs varient selon que vous êtes à Douala, Yaoundé, et selon l'expérience du professionnel.",
-          "en": "Overnight home care in Cameroon typically costs between 15,000 and 30,000 CFA francs per night, depending on the level of skill required and the patient's complexity. Daytime support without medical procedures generally ranges from 10,000 to 20,000 CFA francs. Rates may vary between Douala and Yaoundé and based on the caregiver's experience and qualifications."
+          "fr": "Les tarifs d'un garde-malade à domicile au Cameroun varient selon le niveau de qualification, les horaires (jour ou nuit) et la nature des soins requis. En général, comptez entre 15 000 et 40 000 FCFA par jour. Un profil infirmier ou avec spécialisation (soins post-opératoires, gériatrie) sera dans la fourchette haute. Pour une estimation personnalisée selon la situation de votre proche, contactez GardeMalade Cameroun directement.",
+          "en": "Home caregiver rates in Cameroon typically range from 15,000 to 40,000 CFA francs per day, depending on qualifications, schedule (day or night shifts) and the type of care needed. Profiles with nursing backgrounds or specialisations — post-operative care, elderly support — sit at the higher end of that range. Contact GardeMalade Cameroun for a personalised quote based on your family's specific situation."
         }
       }
     ]

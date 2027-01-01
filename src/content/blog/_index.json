@@ -1,5 +1,30 @@
 [
   {
+    "slug": "systeme-de-sante-au-cameroun-hopitaux-cliniques-privees-et-soins-a-domicile-ce-q",
+    "date": "2027-01-01",
+    "title_fr": "Système santé Cameroun guide : hôpitaux, cliniques et domicile",
+    "title_en": "Healthcare system Cameroon guide: hospitals, clinics & home care",
+    "description_fr": "Système santé Cameroun guide complet : niveaux de soins, hôpitaux publics, cliniques privées et soins à domicile. Tout ce qu'il faut savoir.",
+    "description_en": "Healthcare system Cameroon guide: public hospitals, private clinics and home care explained. Everything families and diaspora need to know.",
+    "focus_keyword_fr": "système santé Cameroun guide",
+    "focus_keyword_en": "healthcare system Cameroon guide",
+    "category": "juridique_administratif",
+    "tags": [
+      "garde-malade",
+      "cameroun",
+      "système de santé",
+      "hôpitaux",
+      "soins à domicile",
+      "cliniques privées"
+    ],
+    "reading_time": 15,
+    "hero_src": "/blog/images/systeme-de-sante-au-cameroun-hopitaux-cliniques-privees-et-soins-a-domicile-ce-q.jpg",
+    "hero_alt_fr": "Infirmière expliquant le système santé Cameroun guide à une famille à l'Hôpital Général de Douala",
+    "hero_alt_en": "Nurse explaining the healthcare system Cameroon guide to a family at a Douala hospital",
+    "chapeau_fr": "Ce système santé Cameroun guide, tu en as besoin dès que la maladie frappe un proche — que tu sois à Douala, à Yaoundé ou à des milliers de kilomètres depuis la diaspora. Entre hôpitaux publics souvent saturés, cliniques privées aux tarifs variables et soins à domicile encore méconnus, s'orienter dans le paysage sanitaire camerounais n'est vraiment pas chose facile. On t'explique tout, clairement et sans jargon.",
+    "chapeau_en": "If you've ever tried to navigate the healthcare system Cameroon guide on behalf of a sick parent back home, you already know how overwhelming it can feel — especially from abroad. Between packed public hospitals, private clinics with wildly varying prices, and a growing home care sector that many families don't even know exists, making the right choice takes information. Here's what you need to know."
+  },
+  {
     "slug": "organiser-les-soins-d-un-parent-malade-au-cameroun-depuis-la-france-ou-le-canada",
     "date": "2026-12-29",
     "title_fr": "Soins parent malade Cameroun diaspora : guide pas à pas",
@@ -389,30 +414,6 @@
     "hero_alt_en": "Cameroonian diaspora member using phone to finance healthcare Cameroon from France via Mobile Money transfer",
     "chapeau_fr": "Financer les soins santé d'un parent au Cameroun depuis la France, c'est souvent une course contre la montre — et contre l'inquiétude. Entre les virements bancaires qui tardent, les factures d'hôpital qui s'accumulent à Douala ou Yaoundé, et les intermédiaires peu fiables, envoyer de l'argent pour la santé de sa famille au mboa peut vite devenir un cauchemar. Ce guide compare concrètement toutes les options disponibles pour la diaspora camerounaise en France.",
     "chapeau_en": "Trying to finance healthcare for a relative in Cameroon from France can feel overwhelming — especially when you're thousands of kilometres away and every hour counts. Whether it's a hospitalisation at the Hôpital Général de Douala, a post-surgery follow-up in Yaoundé, or ongoing home care, knowing your options makes all the difference. This guide breaks down every realistic solution available to the Cameroonian diaspora in France, with honest pros, cons and real figures."
-  },
-  {
-    "slug": "systeme-de-sante-au-cameroun-hopitaux-cliniques-privees-et-soins-a-domicile-ce-q",
-    "date": "2026-09-27",
-    "title_fr": "Système santé Cameroun guide : hôpitaux, cliniques et domicile",
-    "title_en": "Healthcare system Cameroon guide: hospitals, clinics & home care",
-    "description_fr": "Système santé Cameroun guide complet : hôpitaux publics, cliniques privées et soins à domicile. Tarifs, démarches et conseils pratiques. Découvrez tout ici.",
-    "description_en": "Healthcare system Cameroon guide: public hospitals, private clinics and home care explained. Costs, tips and practical steps for families and the diaspora.",
-    "focus_keyword_fr": "système santé Cameroun guide",
-    "focus_keyword_en": "healthcare system Cameroon guide",
-    "category": "juridique_administratif",
-    "tags": [
-      "garde-malade",
-      "cameroun",
-      "système de santé",
-      "soins à domicile",
-      "hôpital"
-    ],
-    "reading_time": 15,
-    "hero_src": "/blog/images/systeme-de-sante-au-cameroun-hopitaux-cliniques-privees-et-soins-a-domicile-ce-q.jpg",
-    "hero_alt_fr": "Infirmière expliquant le système santé Cameroun guide à une famille dans un hôpital de Douala",
-    "hero_alt_en": "Nurse explaining the healthcare system Cameroon guide to a family at a hospital in Douala",
-    "chapeau_fr": "Ce système santé Cameroun guide est fait pour toi — que tu sois une famille qui cherche des soins pour un proche à Douala ou à Yaoundé, ou un membre de la diaspora qui essaie de s'y retrouver depuis l'étranger. Entre hôpitaux publics débordés, cliniques privées et soins à domicile, naviguer dans le parcours de santé camerounais demande une vraie connaissance du terrain. On va tout décortiquer ensemble.",
-    "chapeau_en": "If you've been trying to make sense of the healthcare system Cameroon guide — whether you're based in Douala, Yaoundé, or calling from London or Montreal — you're in the right place. Navigating between public hospitals, private clinics, and home care services can feel overwhelming, especially when you're doing it for a family member. This guide breaks it all down clearly and honestly."
   },
   {
     "slug": "comment-choisir-un-garde-malade-fiable-au-cameroun-7-criteres-essentiels",
